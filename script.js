@@ -128,7 +128,7 @@
           const a=document.createElement('a'); a.href=event.url; a.target='_blank'; a.rel='noopener noreferrer'; a.textContent='Organizer details / registration ↗';
           article.append(status,h,date,place,org); if(event.note){const note=document.createElement('p');note.textContent=event.note;article.append(note);} article.append(a); list.append(article);
           if(map) {
-            const marker=L.circleMarker([event.lat,event.lon],{radius:7,color:'#fff',weight:2,fillColor:color==='red'?'#d94b4b':color==='yellow'?'#e5b832':'#36a66b',fillOpacity:1}).addTo(markerLayer);
+            const pinTier=color==='red'?'red':color==='yellow'?'yellow':'green'; const pinIcon=L.divIcon({className:'cleanup-pin-wrap',html:`<span class=\"cleanup-pin ${pinTier}\" aria-hidden=\"true\"></span>`,iconSize:[26,34],iconAnchor:[13,32],popupAnchor:[0,-29]}); const marker=L.marker([event.lat,event.lon],{icon:pinIcon}).addTo(markerLayer);
             const popup=document.createElement('div'); const strong=document.createElement('strong');strong.textContent=event.name;const p=document.createElement('p');p.textContent=formatDate(event.date)+' · '+event.time;const loc=document.createElement('p');loc.textContent=event.city+', '+event.country;const link=document.createElement('a');link.href=event.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Organizer details / registration';popup.append(strong,p,loc,link);marker.bindPopup(popup);bounds.push([event.lat,event.lon]);
           }
         });
