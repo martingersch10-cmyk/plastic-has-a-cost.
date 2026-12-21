@@ -1,24 +1,36 @@
 # Plastic Has a Cost
 
-An evolving international environmental publication and community action platform. The current GitHub Pages release is a static front-end foundation; secure account, database, CMS, registration, moderation and API capabilities are planned for later backend phases.
+Plastic Has a Cost is being developed as an international environmental publication and action platform, with plastic pollution at its center and related coverage of ocean conservation, wildlife, climate change, waste management and sustainable living.
 
-## Public website
-- `index.html` — homepage and Global Cleanup Map
-- `problem.html`, `wildlife.html`, `climate.html` — issue education
-- `solutions.html` — practical actions and existing cleanup event records
-- `sources.html` — sources and references
-- `news.html` — publication overview
-- `organizations.html` — organization directory framework
-- `campaigns.html` — Campaign Center framework
-- `research.html` — research and data framework
-- `standards.html` — governance, editorial, verification and privacy principles
-- `styles.css`, `platform.css`, `script.js` — site styling and shared interactions
+## Current public website
 
-## Global Cleanup Map
-The homepage map reads the existing event records from the Take Action page, filters upcoming events, and links directly to organizer pages. Red pins indicate events within 7 days, yellow 8–30 days, and green 31 days to 4 months. Confirm dates, availability, meeting points and participation requirements with organizers.
+The current GitHub Pages release is a static website foundation. It includes:
+- Homepage and Global Cleanup Map.
+- Environmental education pages.
+- Practical action and existing cleanup event records.
+- News, organizations, campaigns and research framework pages.
+- Editorial standards, governance and privacy information.
 
-## Development limitations
-GitHub Pages serves static files. It does not provide a secure backend or database. Do not collect passwords, private participant information or payment details in front-end code. Production accounts, event registration, organization verification, CMS workflows and API access require separately deployed backend services.
+The map is a read-only discovery tool. Event dates, availability, meeting points and participation requirements can change; visitors should confirm details with the organizer.
 
-## Architecture
-See [PLATFORM_ARCHITECTURE.md](PLATFORM_ARCHITECTURE.md) for the adopted product, governance, data and technical architecture.
+## Important limitations
+
+GitHub Pages serves static files. It is suitable for public information and client-side interactions, but it does not provide secure server-side accounts, private databases, registration processing, moderation queues or payment processing.
+
+Do not collect passwords, private participant information, children's personal information or payment details in front-end code. Planned features must not be presented as active services.
+
+## Development approach
+
+The project is being built in phases with AI assistance and the user's own work, using parent/guardian support where adult account ownership or business responsibilities are required. Free and low-cost options are preferred.
+
+Every proposed feature is checked for feasibility and classified as:
+1. AI + user.
+2. AI + parent/guardian.
+3. Later.
+4. External expertise or review required before launch.
+
+See:
+- [Master Platform Architecture](PLATFORM_ARCHITECTURE.md)
+- [Practical Development Roadmap](DEVELOPMENT_ROADMAP.md)
+
+The project prioritizes accuracy, transparency, accessibility and a sustainable development pace. A feature is not considered live simply because it appears in the roadmap.
