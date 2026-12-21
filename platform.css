@@ -55,3 +55,8 @@
 .news-brief-context,.directory-focus{font-size:.82rem!important;font-weight:700;color:var(--phc-ink)!important;margin-top:14px}
 .news-brief a,.directory-card a{display:inline-block;margin-top:8px;font-size:.83rem;font-weight:800}
 @media(max-width:650px){.news-brief-grid,.directory-grid{grid-template-columns:1fr}}
+
+
+/* Accessibility: strengthen text contrast on light platform surfaces. */
+:root{--phc-blue:#00658a;--phc-muted:#526873}
+.platform-footer .footer-bottom a{color:#bfd0d7!important}
