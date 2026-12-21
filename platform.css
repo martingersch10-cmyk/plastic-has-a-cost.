@@ -46,3 +46,12 @@
 .data-record .data-record-caveat{font-size:.78rem;border-left:3px solid var(--phc-teal);padding-left:10px}
 .data-record a{font-size:.82rem;font-weight:800}
 @media(max-width:650px){.data-record-grid{grid-template-columns:1fr}}
+
+/* Carefully sourced publication briefs and public organization directory previews. */
+.news-brief-grid,.directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 42px}
+.news-brief,.directory-card{border:1px solid var(--phc-line);border-radius:10px;padding:24px;background:#fff;min-width:0}
+.news-brief h3,.directory-card h3{font-size:1.25rem;line-height:1.3;color:var(--phc-navy);margin:8px 0 12px}
+.news-brief-meta,.directory-region{font-size:.68rem!important;font-weight:800;letter-spacing:.08em;color:var(--phc-blue)!important;margin:0}
+.news-brief-context,.directory-focus{font-size:.82rem!important;font-weight:700;color:var(--phc-ink)!important;margin-top:14px}
+.news-brief a,.directory-card a{display:inline-block;margin-top:8px;font-size:.83rem;font-weight:800}
+@media(max-width:650px){.news-brief-grid,.directory-grid{grid-template-columns:1fr}}
