@@ -1,6 +1,6 @@
 # Plastic Has a Cost — Practical Development Roadmap
 
-Updated: 21 December 2026
+Updated: 20 December 2026
 
 This roadmap focuses on what can realistically be built with AI assistance, the user's own work and parent/guardian support where needed. It avoids assuming access to professional developers, lawyers, consultants or significant funding.
 
@@ -14,7 +14,7 @@ This roadmap focuses on what can realistically be built with AI assistance, the 
 - **Later:** defer until the site, audience, skills or infrastructure justify it.
 - **External review:** do not launch the sensitive feature without appropriate qualified review.
 
-## Progress log — 21 December 2026
+## Progress log — 20 December 2026
 
 ### Completed in the current implementation pass
 - [x] Added semantic page-level H1 headings to the five legacy educational pages while preserving their visual scale. — AI + user

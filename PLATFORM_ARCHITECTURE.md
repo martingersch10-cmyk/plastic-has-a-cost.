@@ -1,6 +1,6 @@
 # Plastic Has a Cost — Master Platform Architecture
 
-Updated: 21 December 2026
+Updated: 20 December 2026
 
 ## 1. Product direction
 
