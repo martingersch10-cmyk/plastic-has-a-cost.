@@ -60,3 +60,10 @@
 /* Accessibility: strengthen text contrast on light platform surfaces. */
 :root{--phc-blue:#00658a;--phc-muted:#526873}
 .platform-footer .footer-bottom a{color:#bfd0d7!important}
+
+
+/* Accessibility: explicit WCAG AA text colors for light surfaces. */
+.platform-kicker{color:#00658a!important}
+.map-legend,.map-event p,.map-disclaimer,.platform-section-head>p,.platform-card p,.platform-topic-grid p,.platform-content p,.platform-content li{color:#526873!important}
+.platform-content a,.platform-inline-link,.map-event a,.platform-card .card-link,.platform-topic-grid a{color:#00658a!important}
+.platform-footer .footer-bottom a{color:#bfd0d7!important}
