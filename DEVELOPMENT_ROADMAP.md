@@ -14,6 +14,32 @@ This roadmap focuses on what can realistically be built with AI assistance, the 
 - **Later:** defer until the site, audience, skills or infrastructure justify it.
 - **External review:** do not launch the sensitive feature without appropriate qualified review.
 
+## Progress log — 21 December 2026
+
+### Completed in the current implementation pass
+- [x] Added semantic page-level H1 headings to the five legacy educational pages while preserving their visual scale. — AI + user
+- [x] Improved mobile navigation keyboard behavior: Escape closes the menu/search panel, and selecting a navigation link closes the menu. — AI + user
+- [x] Preserved visible keyboard focus and reduced-motion CSS support. — AI + user
+- [x] Added screen-reader labels and a text-list alternative description for the cleanup map. — AI + user
+- [x] Retired 12 past-dated cleanup records; 42 records dated today or later remain in the four-month feed. — AI + user
+- [x] Checked 23 unique organizer URLs used by the remaining event records. Some sites block automated access or return a gateway error; these require human review and are not treated as confirmed cancellations. — AI + user
+- [x] Checked all 11 public HTML pages: they returned HTTP 200 in the live-site check. — AI + user
+- [x] Static local-link audit: no broken local file links or missing local fragment targets were found in the checked pages. — AI + user
+- [x] Document structure audit: all checked pages have a language attribute and exactly one H1; checked images have alt attributes. — AI + user
+- [x] JavaScript syntax check passed with Node.js. — AI + user
+- [x] Added four source-linked environmental indicator records and expanded the public source list to 19 entries. — AI + user
+- [x] Added three dated curated environmental news briefs with original publisher links. — AI + user
+- [x] Added six researched organization preview profiles with an explicit no-endorsement/no-verification notice. — AI + user
+
+### Still outstanding
+- [ ] Render and inspect desktop and mobile screenshots, including the open mobile navigation state. — Browser test connection pending
+- [ ] Manually test keyboard-only navigation and a screen reader. — AI + user
+- [ ] Manually verify the event details and dates on organizer pages that block automated requests or show provisional information. — AI + user
+- [ ] Check external links that reject automated requests; an HTTP 403 does not prove a link is broken. — AI + user
+- [ ] Test the live map interaction, filters, popup links and fallback state in a real browser. — Browser test connection pending
+
+The live-site HTTP checks and static source checks do not replace visual, usability, screen-reader or full accessibility testing. No WCAG conformance claim is made.
+
 ## Phase 1 — Public website foundation
 
 ### Site quality and reliability

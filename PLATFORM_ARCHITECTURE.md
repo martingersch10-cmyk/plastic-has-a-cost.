@@ -257,7 +257,7 @@ Phases are gates, not deadlines. Move forward only when the previous phase is wo
 
 ## 14. Current implementation status
 
-The GitHub Pages release is a static front-end foundation. The homepage, map interface, education pages, publication/organization/campaign/research frameworks and standards page exist in the repository.
+The GitHub Pages release is a static front-end foundation. The homepage, read-only cleanup map and event list, education pages, curated news briefs, six public organization preview profiles, four source-linked environmental indicators, campaign framework, research framework and standards page exist in the repository. In the December 2026 implementation pass, expired cleanup records were retired, older page headings and mobile keyboard navigation were improved, and internal links and JavaScript syntax were statically checked. Desktop/mobile visual review, manual screen-reader testing and complete event verification remain outstanding.
 
 The following are not currently operational merely because they appear in the architecture:
 - Account creation and login.
