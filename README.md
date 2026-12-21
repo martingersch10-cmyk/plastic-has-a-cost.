@@ -1,30 +1,24 @@
 # Plastic Has a Cost
 
-A responsive, one-page educational website for a Civic Action Project about plastic pollution, ocean wildlife and climate change.
+An evolving international environmental publication and community action platform. The current GitHub Pages release is a static front-end foundation; secure account, database, CMS, registration, moderation and API capabilities are planned for later backend phases.
 
-## Files
-- `index.html` — page content and sections
-- `styles.css` — responsive visual design
-- `script.js` — mobile navigation
+## Public website
+- `index.html` — homepage and Global Cleanup Map
+- `problem.html`, `wildlife.html`, `climate.html` — issue education
+- `solutions.html` — practical actions and existing cleanup event records
+- `sources.html` — sources and references
+- `news.html` — publication overview
+- `organizations.html` — organization directory framework
+- `campaigns.html` — Campaign Center framework
+- `research.html` — research and data framework
+- `standards.html` — governance, editorial, verification and privacy principles
+- `styles.css`, `platform.css`, `script.js` — site styling and shared interactions
 
-## Publish for free with GitHub Pages
+## Global Cleanup Map
+The homepage map reads the existing event records from the Take Action page, filters upcoming events, and links directly to organizer pages. Red pins indicate events within 7 days, yellow 8–30 days, and green 31 days to 4 months. Confirm dates, availability, meeting points and participation requirements with organizers.
 
-1. Sign in to GitHub or create a free account.
-2. Create a new **public** repository named `plastic-has-a-cost` (or another name you prefer).
-3. Upload `index.html`, `styles.css`, and `script.js` to the repository's root folder.
-4. Open the repository's **Settings → Pages**.
-5. Under **Build and deployment**, select **Deploy from a branch**.
-6. Choose branch **main** and folder **/(root)**, then save.
-7. Wait a few minutes. GitHub will show your website address, usually:
-   `https://YOUR-USERNAME.github.io/plastic-has-a-cost/`
+## Development limitations
+GitHub Pages serves static files. It does not provide a secure backend or database. Do not collect passwords, private participant information or payment details in front-end code. Production accounts, event registration, organization verification, CMS workflows and API access require separately deployed backend services.
 
-No paid hosting or custom domain is required. GitHub Pages is free for public repositories.
-
-## Customize before publishing
-- Replace the team/project details if your teacher wants names or class information.
-- Check every statistic against the linked source and include any citation format your teacher requires.
-- Replace any image if it does not fit your message. Images currently load from Unsplash, so internet access is needed to display them.
-- Test the page on a phone and laptop before submitting.
-
-## Important notes
-The website is educational and does not claim that beach litter is the main driver of climate change. It explains that plastic's climate impact occurs across its lifecycle, especially in fossil-fuel extraction and manufacturing. The statistics are tied to the dates and definitions in their source organizations.
+## Architecture
+See [PLATFORM_ARCHITECTURE.md](PLATFORM_ARCHITECTURE.md) for the adopted product, governance, data and technical architecture.

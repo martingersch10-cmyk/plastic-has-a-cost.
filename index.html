@@ -1,55 +1,96 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Explore how plastic pollution affects oceans, wildlife and climate, and discover practical ways to reduce waste and take action." name="description"/>
-<meta content="#092f3b" name="theme-color"/>
-<title>Plastic Has a Cost | Our Oceans. Our Responsibility.</title>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="styles.css" rel="stylesheet"/>
-<style>.topic-list{display:grid;grid-template-columns:1fr;gap:24px;margin-top:32px}.topic-list .topic-feature{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);padding:0;overflow:hidden;text-decoration:none;color:inherit;align-items:stretch}.topic-feature img{display:block;width:100%;height:100%;min-height:240px;object-fit:cover}.topic-copy{padding:32px;align-self:center}.topic-copy h3{font-size:clamp(1.5rem,3vw,2.3rem);margin:12px 0}.topic-feature:focus-visible{outline:3px solid currentColor;outline-offset:4px}@media(max-width:650px){.topic-list .topic-feature{grid-template-columns:1fr}.topic-feature img{height:210px;min-height:0}.topic-copy{padding:24px}}</style><meta content="website" property="og:type"/><meta content="Plastic Has a Cost | Our Oceans. Our Responsibility." property="og:title"/><meta content="Explore how plastic pollution affects oceans, wildlife and climate, and discover practical ways to reduce waste and take action." property="og:description"/><link href="favicon.svg" rel="icon" type="image/svg+xml"/></head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Discover environmental journalism, research, organizations and community cleanups through Plastic Has a Cost.">
+<meta name="theme-color" content="#082B45">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Plastic Has a Cost — Our planet needs action. Not promises.">
+<meta property="og:description" content="Explore environmental issues, find local action and connect with organizations working for a healthier planet.">
+<title>Plastic Has a Cost | Global environmental action</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="platform.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script defer src="script.js"></script>
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-<a aria-label="Plastic Has a Cost home" class="brand" href="index.html">
-<span aria-hidden="true" class="brand-mark">P<span>·</span></span>
-<span>PLASTIC <b>HAS A COST</b></span>
-</a>
-<button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">☰</button>
-<nav aria-label="Main navigation" class="nav">
-<a href="problem.html">The problem</a>
-<a href="wildlife.html">Wildlife</a>
-<a href="climate.html">Climate</a>
-<a href="solutions.html">Take action</a>
-<a class="nav-cta" href="sources.html">Our sources </a>
-</nav>
-</header>
+<header class="site-header" aria-label="Site header"></header>
 <main id="main">
-<section class="hero" id="home">
-<div class="hero-overlay"></div>
-<div class="hero-content">
-<p class="eyebrow light"><span></span> A CIVIC ACTION PROJECT by Martin Gersch, Matti Geiselhart and William Chen </p>
-<h1>Plastic has a cost.<br/><em>Our oceans pay it.</em></h1>
-<p class="hero-copy">Plastic pollution doesn't disappear when it leaves our hands. It travels through waterways, threatens wildlife and adds to the climate impact of our throwaway culture.</p>
-</div>
-<div class="hero-caption">OCEAN HEALTH IS CONNECTED TO ALL OF US.</div>
-<div class="hero-scroll">SCROLL TO EXPLORE </div>
+<section class="platform-hero">
+  <div class="platform-hero-shade"></div>
+  <div class="platform-hero-content">
+    <p class="platform-eyebrow">A GLOBAL ENVIRONMENTAL ACTION NETWORK</p>
+    <h1>Our planet needs action.<br><em>Not promises.</em></h1>
+    <p>Discover the issues shaping our environment, find community initiatives near you and connect with organizations working toward lasting change.</p>
+    <div class="hero-actions">
+      <a class="platform-button light" href="#global-cleanup-map">Find an event <span aria-hidden="true">↗</span></a>
+      <a class="platform-text-link" href="organizations.html">Explore the network <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="platform-hero-caption">PLASTIC HAS A COST · ENVIRONMENTAL ACTION, CONNECTED</div>
 </section>
-<section class="solutions section"><div class="section-kicker">EXPLORE THE PROJECT</div><h2>Learn. Share. <em>Take action.</em></h2><div class="topic-list"><a class="action-card topic-feature" href="problem.html"><img alt="Plastic waste along a shoreline" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/><div class="topic-copy"><span class="action-number">01</span><h3>The Problem</h3><p>Plastic waste travels from streets and rivers into our oceans, where it can persist for generations. Discover where it comes from and why it is so difficult to remove.</p><p style="margin-top:1rem;font-weight:700">Read more</p></div></a>
-<a class="action-card topic-feature" href="wildlife.html"><img alt="Underwater marine habitat" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/><div class="topic-copy"><span class="action-number">02</span><h3>Wildlife</h3><p>Marine animals can swallow plastic or become trapped in discarded fishing gear. Explore how pollution affects individual species and entire ecosystems.</p><p style="margin-top:1rem;font-weight:700">Read more</p></div></a>
-<a class="action-card topic-feature" href="climate.html"><img alt="Industrial facilities" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/><div class="topic-copy"><span class="action-number">03</span><h3>Climate Change</h3><p>Plastic contributes to greenhouse gas emissions throughout its lifecycle, from fossil fuel extraction to disposal. Learn how this connects to climate change and ocean health.</p><p style="margin-top:1rem;font-weight:700">Read more</p></div></a>
-<a class="action-card topic-feature" href="solutions.html"><img alt="Community volunteers working together" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/><div class="topic-copy"><span class="action-number">04</span><h3>Solutions &amp; Action</h3><p>Reducing unnecessary plastic and improving waste systems can help protect our oceans. Discover practical steps for individuals, communities, businesses and governments.</p><p style="margin-top:1rem;font-weight:700">Read more</p></div></a>
-<a class="action-card" href="sources.html" style="display:block;text-decoration:none;color:inherit"><span class="action-number">05</span><h3>Sources &amp; References</h3><p>Explore the scientific research and public organizations behind this project. Find reliable information about plastic pollution, wildlife and climate change.</p><p style="margin-top:1rem;font-weight:700">Read more</p></a></div></section>
+
+<section class="platform-map-section" id="global-cleanup-map">
+  <div class="platform-section-head">
+    <div><p class="platform-kicker">TURN CONCERN INTO ACTION</p><h2>The Global Cleanup Map</h2></div>
+    <p>Find community cleanups and environmental events. Event information and registration are provided by the listed organizers.</p>
+  </div>
+  <div class="map-controls" aria-label="Map filters">
+    <label>Time period
+      <select id="map-range"><option value="120">Next four months</option><option value="30">Next 30 days</option><option value="7">Next 7 days</option></select>
+    </label>
+    <label>Event type
+      <select id="map-type"><option value="all">All event types</option><option value="beach">Beach cleanup</option><option value="river">River / creek cleanup</option><option value="city">City / community cleanup</option><option value="park">Park cleanup</option></select>
+    </label>
+    <label>Country
+      <select id="map-country"><option value="all">All countries</option></select>
+    </label>
+  </div>
+  <div class="map-legend" aria-label="Map marker date legend">
+    <span><i class="legend-dot red"></i> Within 7 days</span>
+    <span><i class="legend-dot yellow"></i> 8–30 days</span>
+    <span><i class="legend-dot green"></i> 31 days–4 months</span>
+  </div>
+  <div class="global-map-layout">
+    <div id="global-map" role="application" aria-label="Interactive map of upcoming cleanup events"><p class="map-loading">Loading upcoming events map…</p></div>
+    <div class="map-results-panel"><div class="map-results-heading"><strong>Upcoming events</strong><span id="map-result-count" aria-live="polite">Loading…</span></div><div id="map-event-list" class="map-event-list"><p>Loading event listings…</p></div></div>
+  </div>
+  <p class="map-disclaimer">Listings link to the organizer's event page. Dates, availability, meeting points and participation requirements can change; confirm details with the organizer before attending. Some listings are regional or recurring events rather than a single confirmed meeting point.</p>
+  <a class="platform-inline-link" href="solutions.html">View event information and practical cleanup guidance →</a>
+</section>
+
+<section class="platform-section soft">
+  <div class="platform-section-head"><div><p class="platform-kicker">CONNECT LOCALLY. ACT GLOBALLY.</p><h2>Explore the network</h2></div><p>Plastic Has a Cost is being developed as a shared platform for environmental organizations, volunteers, researchers and contributors.</p></div>
+  <div class="platform-card-grid three">
+    <a class="platform-card" href="organizations.html"><span class="card-index">01 / ORGANIZATIONS</span><h3>Find organizations</h3><p>Discover nonprofits, educational institutions and community initiatives working on environmental issues.</p><span class="card-link">Explore the directory →</span></a>
+    <a class="platform-card" href="campaigns.html"><span class="card-index">02 / CAMPAIGNS</span><h3>Follow collective action</h3><p>Explore the planned Campaign Center for local initiatives and international environmental campaigns.</p><span class="card-link">Explore campaigns →</span></a>
+    <a class="platform-card" href="research.html"><span class="card-index">03 / DATA & RESEARCH</span><h3>Understand the evidence</h3><p>Connect accessible explanations with scientific studies, reports, statistics and original sources.</p><span class="card-link">Explore research →</span></a>
+  </div>
+</section>
+
+<section class="platform-section">
+  <div class="platform-section-head"><div><p class="platform-kicker">INFORMED BY EVIDENCE</p><h2>Understand the issues</h2></div><p>Plastic pollution is connected to ocean health, wildlife, waste systems and the climate impact of materials across their lifecycle.</p></div>
+  <div class="platform-topic-grid">
+    <a href="problem.html"><span>01</span><h3>Plastic pollution</h3><p>Where plastic waste comes from, how it moves through the environment and why prevention matters.</p>Explore the issue →</a>
+    <a href="wildlife.html"><span>02</span><h3>Wildlife & biodiversity</h3><p>How pollution affects marine animals, habitats and ecological systems.</p>Explore wildlife →</a>
+    <a href="climate.html"><span>03</span><h3>Climate change</h3><p>Understand the climate footprint of plastic across extraction, production and disposal.</p>Explore climate →</a>
+    <a href="solutions.html"><span>04</span><h3>Sustainable living</h3><p>Practical actions, waste prevention and community-led solutions.</p>Explore solutions →</a>
+  </div>
+</section>
+
+<section class="platform-newsletter">
+  <p class="platform-kicker">STAY INFORMED</p><h2>Knowledge should lead to action.</h2>
+  <p>Our planned newsletters will bring together environmental reporting, research and opportunities to participate. Newsletter subscriptions will be introduced in a later release.</p>
+  <a class="platform-button light" href="news.html">Explore the publication <span aria-hidden="true">→</span></a>
+</section>
 </main>
-<footer class="footer">
-<a class="brand brand-footer" href="index.html"><span class="brand-mark">P<span>·</span></span><span>PLASTIC <b>HAS A COST</b></span></a>
-<p>Our Oceans. Our Responsibility.</p>
-<a class="back-top" href="index.html">BACK TO TOP</a>
-<nav aria-label="Footer navigation" class="footer-nav"><a href="problem.html">The problem</a><a href="wildlife.html">Wildlife</a><a href="climate.html">Climate</a><a href="solutions.html">Take action</a><a href="sources.html">Sources</a></nav><div class="footer-bottom"><span>© 2026 Plastic Has a Cost — Civic Action Project</span><span>Learn. Share. Take action.</span></div>
-</footer>
-<script src="script.js"></script>
+<footer class="platform-footer"><div class="footer-main"><a class="brand" href="index.html"><span class="brand-mark">P<span>·</span></span><span>PLASTIC <b>HAS A COST</b></span></a><p>Our planet needs action. Not promises.</p><nav aria-label="Footer"><a href="news.html">News</a><a href="organizations.html">Organizations</a><a href="campaigns.html">Campaigns</a><a href="research.html">Data & Research</a><a href="standards.html">Standards & privacy</a></nav></div><div class="footer-bottom"><span>© 2026 Plastic Has a Cost</span><span>Environmental information and community action</span></div></footer>
 </body>
 </html>

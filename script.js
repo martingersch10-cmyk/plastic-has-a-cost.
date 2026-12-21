@@ -1,24 +1,133 @@
-
-const menuButton = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav");
-
-if (menuButton && nav) {
-  menuButton.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", String(open));
-    menuButton.setAttribute(
-      "aria-label",
-      open ? "Close navigation" : "Open navigation"
-    );
-    menuButton.textContent = open ? "×" : "☰";
-  });
-
-  nav.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      nav.classList.remove("open");
-      menuButton.setAttribute("aria-expanded", "false");
-      menuButton.setAttribute("aria-label", "Open navigation");
-      menuButton.textContent = "☰";
+(() => {
+  const navMarkup = `
+    <a aria-label="Plastic Has a Cost home" class="brand" href="index.html"><span aria-hidden="true" class="brand-mark">P<span>·</span></span><span>PLASTIC <b>HAS A COST</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">☰</button>
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="news.html">News</a>
+      <details><summary>The Issue ▾</summary><div class="nav-dropdown"><a href="problem.html">Plastic Pollution</a><a href="wildlife.html">Wildlife & Biodiversity</a><a href="climate.html">Climate Change</a></div></details>
+      <details><summary>Take Action ▾</summary><div class="nav-dropdown"><a href="index.html#global-cleanup-map">Global Cleanup Map</a><a href="organizations.html">Organizations</a><a href="campaigns.html">Campaigns</a><a href="solutions.html">Practical Actions</a></div></details>
+      <a href="solutions.html">Sustainable Living</a>
+      <a href="research.html">Data & Research</a>
+      <button class="nav-search-button" type="button" aria-expanded="false" aria-label="Search the website">⌕ Search</button>
+      <a class="nav-cta" href="standards.html#accounts" title="Account features are in development">Account system · planned</a>
+      <div class="nav-search" role="search"><label class="sr-only" for="site-search-input">Search Plastic Has a Cost</label><input id="site-search-input" type="search" placeholder="Search articles, topics and resources"><div class="search-results" aria-live="polite"></div></div>
+    </nav>`;
+  function initHeader() {
+    const header = document.querySelector('header.site-header');
+    if (!header) return;
+    header.innerHTML = navMarkup;
+    const toggle = header.querySelector('.menu-toggle');
+    const nav = header.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      toggle.textContent = open ? '×' : '☰';
     });
-  });
-}
+    const searchButton = header.querySelector('.nav-search-button');
+    const searchPanel = header.querySelector('.nav-search');
+    const searchInput = header.querySelector('#site-search-input');
+    const searchResults = header.querySelector('.search-results');
+    searchButton.addEventListener('click', () => {
+      const open = searchPanel.classList.toggle('open');
+      searchButton.setAttribute('aria-expanded', String(open));
+      if (open) searchInput.focus();
+    });
+    const pages = [
+      ['Home','index.html'],['News','news.html'],['Plastic Pollution','problem.html'],
+      ['Wildlife & Biodiversity','wildlife.html'],['Climate Change','climate.html'],
+      ['Sustainable Living & Take Action','solutions.html'],['Organizations','organizations.html'],
+      ['Campaigns','campaigns.html'],['Data & Research','research.html'],['Standards & Privacy','standards.html']
+    ];
+    let index = [];
+    Promise.all(pages.map(async ([label,url]) => {
+      try {
+        const response = await fetch(url);
+        if (!response.ok) return null;
+        const html = await response.text();
+        const doc = new DOMParser().parseFromString(html,'text/html');
+        return {label,url,text:(doc.body?.innerText || doc.body?.textContent || '').toLowerCase()};
+      } catch { return null; }
+    })).then(items => { index = items.filter(Boolean); });
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      searchResults.replaceChildren();
+      if (q.length < 2) return;
+      const matches = index.filter(item => item.label.toLowerCase().includes(q) || item.text.includes(q)).slice(0,7);
+      if (!matches.length) { const p=document.createElement('p'); p.textContent='No matching pages found.'; searchResults.append(p); return; }
+      matches.forEach(item => { const a=document.createElement('a'); a.href=item.url; a.textContent=item.label; searchResults.append(a); });
+    });
+    header.querySelectorAll('details').forEach(details => details.addEventListener('toggle', () => {
+      if (details.open) header.querySelectorAll('details').forEach(other => { if (other !== details) other.open = false; });
+    }));
+  }
+  function addPlatformStylesheet() {
+    if (document.querySelector('link[href="platform.css"]')) return;
+    const link=document.createElement('link'); link.rel='stylesheet'; link.href='platform.css'; document.head.append(link);
+  }
+  function dateOffset(date) {
+    const today=new Date(); today.setHours(0,0,0,0);
+    const target=new Date(date+'T12:00:00'); target.setHours(0,0,0,0);
+    return Math.round((target-today)/86400000);
+  }
+  function tier(offset) { return offset <= 7 ? 'red' : offset <= 30 ? 'yellow' : 'green'; }
+  function formatDate(date) { return new Date(date+'T12:00:00').toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric',year:'numeric'}); }
+  async function initMap() {
+    const mapEl=document.getElementById('global-map');
+    if (!mapEl) return;
+    const list=document.getElementById('map-event-list');
+    const count=document.getElementById('map-result-count');
+    const range=document.getElementById('map-range');
+    const type=document.getElementById('map-type');
+    const country=document.getElementById('map-country');
+    try {
+      const response=await fetch('solutions.html');
+      if (!response.ok) throw new Error('Could not load event data');
+      const html=await response.text();
+      const match=html.match(/const cleanupEvents = (\[[\s\S]*?\]);/);
+      if (!match) throw new Error('Event data not found');
+      const events=JSON.parse(match[1]);
+      const countries=[...new Set(events.map(e=>e.country))].sort();
+      countries.forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;country.append(o);});
+      const map=window.L ? L.map(mapEl,{scrollWheelZoom:false}).setView([22,0],2) : null;
+      if (map) L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);
+      const markerLayer=map ? L.layerGroup().addTo(map) : null;
+      function render() {
+        list.replaceChildren(); if(markerLayer) markerLayer.clearLayers();
+        const max=Number(range.value);
+        const visible=events.filter(e=>{
+          const days=dateOffset(e.date);
+          const kindOK=type.value==='all'||(type.value==='beach'&&/beach/i.test(e.kind))||(type.value==='river'&&/(river|creek)/i.test(e.kind))||(type.value==='park'&&/park/i.test(e.kind))||(type.value==='city'&&/(city|town|neighborhood)/i.test(e.kind));
+          return days>=0&&days<=max&&kindOK&&(country.value==='all'||e.country===country.value);
+        }).sort((a,b)=>a.date.localeCompare(b.date)||a.city.localeCompare(b.city));
+        count.textContent=visible.length+' listed';
+        const bounds=[];
+        visible.forEach(event=>{
+          const days=dateOffset(event.date),color=tier(days);
+          const article=document.createElement('article'); article.className='map-event';
+          const status=document.createElement('div'); status.className='event-date-tier'; status.style.color=color==='red'?'#b63838':color==='yellow'?'#9b7410':'#238451'; status.textContent=color==='red'?'WITHIN 7 DAYS':color==='yellow'?'WITHIN 30 DAYS':'WITHIN 4 MONTHS';
+          const h=document.createElement('h3'); h.textContent=event.name;
+          const date=document.createElement('p'); date.textContent=formatDate(event.date)+' · '+event.time;
+          const place=document.createElement('p'); place.textContent=event.city+', '+event.country;
+          const org=document.createElement('p'); org.textContent=event.org;
+          const a=document.createElement('a'); a.href=event.url; a.target='_blank'; a.rel='noopener noreferrer'; a.textContent='Organizer details / registration ↗';
+          article.append(status,h,date,place,org); if(event.note){const note=document.createElement('p');note.textContent=event.note;article.append(note);} article.append(a); list.append(article);
+          if(map) {
+            const marker=L.circleMarker([event.lat,event.lon],{radius:7,color:'#fff',weight:2,fillColor:color==='red'?'#d94b4b':color==='yellow'?'#e5b832':'#36a66b',fillOpacity:1}).addTo(markerLayer);
+            const popup=document.createElement('div'); const strong=document.createElement('strong');strong.textContent=event.name;const p=document.createElement('p');p.textContent=formatDate(event.date)+' · '+event.time;const loc=document.createElement('p');loc.textContent=event.city+', '+event.country;const link=document.createElement('a');link.href=event.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Organizer details / registration';popup.append(strong,p,loc,link);marker.bindPopup(popup);bounds.push([event.lat,event.lon]);
+          }
+        });
+        if (!visible.length) {const p=document.createElement('p');p.textContent='No upcoming listings match these filters. Try a longer time period.';list.append(p);}
+        if(map&&bounds.length) map.fitBounds(bounds,{padding:[24,24],maxZoom:5});
+        if(!map) mapEl.innerHTML='<p class="map-loading">The interactive map could not load. You can still browse the event list.</p>';
+      }
+      [range,type,country].forEach(el=>el.addEventListener('change',render));
+      render();
+    } catch (error) {
+      mapEl.innerHTML='<p class="map-loading">The event map is temporarily unavailable. Please use the <a href="solutions.html">cleanup event listings</a>.</p>';
+      list.innerHTML='<p>Event listings remain available on the Take Action page.</p>'; count.textContent='Unavailable';
+    }
+  }
+  document.addEventListener('DOMContentLoaded',()=>{addPlatformStylesheet();initHeader();initMap();});
+})();
