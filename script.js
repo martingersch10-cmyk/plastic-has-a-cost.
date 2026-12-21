@@ -19,20 +19,34 @@
     header.innerHTML = navMarkup;
     const toggle = header.querySelector('.menu-toggle');
     const nav = header.querySelector('.nav');
-    toggle.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
+    function setMobileNavOpen(open) {
+      nav.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
       toggle.textContent = open ? 'Close' : 'Menu';
-    });
+    }
+    toggle.addEventListener('click', () => setMobileNavOpen(!nav.classList.contains('open')));
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMobileNavOpen(false)));
     const searchButton = header.querySelector('.nav-search-button');
     const searchPanel = header.querySelector('.nav-search');
     const searchInput = header.querySelector('#site-search-input');
     const searchResults = header.querySelector('.search-results');
-    searchButton.addEventListener('click', () => {
-      const open = searchPanel.classList.toggle('open');
+    function setSearchOpen(open) {
+      searchPanel.classList.toggle('open', open);
       searchButton.setAttribute('aria-expanded', String(open));
       if (open) searchInput.focus();
+    }
+    searchButton.addEventListener('click', () => setSearchOpen(!searchPanel.classList.contains('open')));
+    header.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      if (searchPanel.classList.contains('open')) {
+        setSearchOpen(false);
+        searchButton.focus();
+      }
+      if (nav.classList.contains('open')) {
+        setMobileNavOpen(false);
+        toggle.focus();
+      }
     });
     const pages = [
       ['Home','index.html'],['News','news.html'],['Plastic Pollution','problem.html'],
