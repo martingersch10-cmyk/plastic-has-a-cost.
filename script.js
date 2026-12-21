@@ -1,7 +1,7 @@
 (() => {
   const navMarkup = `
     <a aria-label="Plastic Has a Cost home" class="brand" href="index.html"><span aria-hidden="true" class="brand-mark">P<span>·</span></span><span>PLASTIC <b>HAS A COST</b></span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">☰</button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">Menu</button>
     <nav class="nav" id="primary-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="news.html">News</a>
@@ -9,7 +9,7 @@
       <details><summary>Take Action ▾</summary><div class="nav-dropdown"><a href="index.html#global-cleanup-map">Global Cleanup Map</a><a href="organizations.html">Organizations</a><a href="campaigns.html">Campaigns</a><a href="solutions.html">Practical Actions</a></div></details>
       <a href="solutions.html">Sustainable Living</a>
       <a href="research.html">Data & Research</a>
-      <button class="nav-search-button" type="button" aria-expanded="false" aria-label="Search the website">⌕ Search</button>
+      <button class="nav-search-button" type="button" aria-expanded="false" aria-label="Search the website">Search</button>
       <a class="nav-cta" href="standards.html#accounts" title="Account features are in development">Account system · planned</a>
       <div class="nav-search" role="search"><label class="sr-only" for="site-search-input">Search Plastic Has a Cost</label><input id="site-search-input" type="search" placeholder="Search articles, topics and resources"><div class="search-results" aria-live="polite"></div></div>
     </nav>`;
@@ -23,7 +23,7 @@
       const open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-      toggle.textContent = open ? '×' : '☰';
+      toggle.textContent = open ? 'Close' : 'Menu';
     });
     const searchButton = header.querySelector('.nav-search-button');
     const searchPanel = header.querySelector('.nav-search');
