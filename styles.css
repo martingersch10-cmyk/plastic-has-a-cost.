@@ -24,9 +24,7 @@
 .cleanup-card .cleanup-date{font-weight:700;color:var(--ink)}
 .cleanup-card a{display:inline-block;margin-top:9px;color:#167f79;font-weight:700;font-size:.8rem;text-decoration:none;border-bottom:1px solid #80c6bc;padding-bottom:3px}
 .cleanup-type{font-size:.62rem;letter-spacing:.12em;font-weight:800;color:#267e76;text-transform:uppercase}
-.cleanup-pin-wrap{background:transparent;border:0}.cleanup-pin{position:relative;display:block;width:19px;height:19px;box-sizing:border-box;border:2px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 2px 6px rgba(0,0,0,.42)}.cleanup-pin::after{content:"";position:absolute;width:6px;height:6px;left:4.5px;top:4.5px;border-radius:50%;background:#fff}
-.cleanup-pin.red{background:#df4b4b}.cleanup-pin.yellow{background:#e5b52d}.cleanup-pin.green{background:#319b67}
-.cleanup-note{font-size:.74rem;color:#7b8d8e;margin-top:12px}
+.cleanup-pin-wrap{background:transparent;border:0}.cleanup-pin{display:block;width:32px;height:44px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}.cleanup-pin svg{display:block;width:100%;height:100%;overflow:visible}.cleanup-pin-shape{stroke:#fff;stroke-width:1.4;stroke-linejoin:round}.cleanup-pin.red .cleanup-pin-shape{fill:#df4b4b}.cleanup-pin.yellow .cleanup-pin-shape{fill:#e5b52d}.cleanup-pin.green .cleanup-pin-shape{fill:#319b67} .cleanup-note{font-size:.74rem;color:#7b8d8e;margin-top:12px}
 @media(max-width:650px){.cleanup-list{grid-template-columns:1fr}#cleanup-map-view{height:440px}.cleanup-controls{align-items:flex-start;flex-direction:column}}
 
 /* Publication polish: accessible focus, consistent footer navigation and map filters. */
