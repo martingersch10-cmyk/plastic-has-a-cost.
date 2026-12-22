@@ -10,7 +10,7 @@
       <a href="solutions.html">Sustainable Living</a>
       <a href="research.html">Data & Research</a>
       <button class="nav-search-button" type="button" aria-expanded="false" aria-label="Search the website">Search</button>
-      <a class="nav-cta" href="standards.html#accounts" title="Account features are in development">Account system · planned</a>
+      <a class="nav-cta" href="standards.html#community-features" title="Visitor and organization accounts are deferred and are not currently available">Accounts · deferred</a>
       <div class="nav-search" role="search"><label class="sr-only" for="site-search-input">Search Plastic Has a Cost</label><input id="site-search-input" type="search" placeholder="Search articles, topics and resources"><div class="search-results" aria-live="polite"></div></div>
     </nav>`;
   function initHeader() {
