@@ -8,9 +8,9 @@
 - Original live dataset: **42 records** (the previously stated 54 was not present in the repository snapshot).
 - **1 expired** record removed (Camp Cronin, 20 December 2026).
 - **6 unverified** Deauville records removed from the public map pending a working, date-specific organizer source.
-- **35** original future records retained: 23 verified and 12 retained with an explicit warning where meeting-point or logistics details remain incomplete.
+- **34** original future records retained: 22 verified and 12 retained with an explicit warning where meeting-point or logistics details remain incomplete.
 - **4 additional future listings** added after confirmation on organizer calendars.
-- Updated public map: **39 active records**.
+- Updated public map: **38 active records** (26 verified and 12 retained with explicit warnings).
 - Homepage map and Take Action map use the same `solutions.html` event dataset; no duplicate homepage event dataset exists.
 
 ## Original 42 records — audit disposition
@@ -58,7 +58,7 @@
 | 2027-04-11 | Embarcadero Community Cleanup | Verified | Official organizer/event listing confirms the scheduled event and date; meeting-point details are included where available. | [Open source](https://www.mobilize.us/mobilize/event/1075479/) |
 | 2027-04-17 | Minneapolis Earth Day Cleanup | Needs correction — retained with warning | Event confirmed; neighborhood sites are due to be announced March 12; pin is citywide locator. | [Open source](https://www.minneapolisparks.org/activities-events/events/earth_day_cleanup/) |
 | 2027-04-17 | Seal Beach Cleanup | Needs correction — retained with warning | April 17 has two meeting locations; listing note now identifies both and asks volunteers to confirm their chosen site. | [Open source](https://www.saveourbeach.org/beach-clean-ups/) |
-| 2027-04-18 | Earth Month Nothin’ But Sand Beach Cleanup | Verified | Official organizer/event listing confirms the scheduled event and date; meeting-point details are included where available. | [Open source](https://healthebay.org/category/event/) |
+| 2027-04-18 | Earth Month Nothin’ But Sand Beach Cleanup | Expired — removed | The linked Heal the Bay source is explicitly part of its Earth Month 2026 calendar and identifies Saturday, April 18, 2026; it does not verify an April 18, 2027 event. No 2027 listing was confirmed, so the record was removed. | [Open source](https://healthebay.org/category/take-action/) |
 
 ## Additional verified listings added
 
@@ -75,7 +75,7 @@
 - Replaced broad/ambiguous location descriptions with venue or meeting-point details where the organizer supplied them.
 - Kept approximate locator pins for citywide, watershed-wide, countywide or island-area events where one exact meeting point has not yet been published; the card notes explicitly explain this.
 - Corrected Sweep the Hooch to 9:00 am–noon ET and Minneapolis Earth Day to 9:30 am–noon CT.
-- Corrected the April Heal the Bay event to the date-specific organizer page and Tower 1550 meeting location.
+- Removed the April Heal the Bay listing after confirming that its linked source was the 2026 Earth Month calendar, not a 2027 event listing. The January 2027 Heal the Bay listing remains separate and carries its own meeting-point warning.
 - Added the April 10 TradeWinds, Treasure Island and Tamarindo cleanups, plus Save Our Shores’ January 9 Beer Can Beach cleanup.
 - Harmonized both map filters to a 121-day window (December 21, 2026 through April 21, 2027) so the four-month legend and range agree.
 - Red/yellow/green pin logic remains: 0–7 days, 8–30 days, and 31–121 days.
@@ -92,3 +92,9 @@
 - Rechecked the Coney Island Community Beach Cleanup against the official OnePA event page. It confirms 24 January 2027, 8:00–11:00 a.m. Singapore time, organizer Punggol Gems RN and a registration closing date of 24 January 2027. OnePA does not publish a precise beach meeting point on the public page; vacancies and pricing require the event's booking flow.
 - The Coney Island record was already present in the 39-event dataset; it was not duplicated. Its map note now states the confirmed date/time and registration close while retaining the approximate island locator warning.
 - Both maps now use solid teardrop SVG pins instead of circular markers. Event coordinates, event data, popups, filters and red/yellow/green timing tiers are unchanged.
+### Event-source correction — 22 December 2026
+
+- Removed the April 18 Heal the Bay record from the public dataset. The linked source page is explicitly labelled “Heal the Bay Earth Month 2026” and identifies the cleanup as Saturday, April 18, 2026; the event page also reports it as passed. It does not substantiate the dataset's April 18, 2027 date. [Official Heal the Bay calendar](https://healthebay.org/category/take-action/).
+- No date-specific Heal the Bay listing for April 2027 was confirmed during this check. The event will only be restored if the organizer publishes a matching 2027 listing.
+- Current dataset after correction: **38 records** — **26 verified** and **12 retained with explicit warnings**. No expired records, duplicate identities, invalid dates, missing required fields, invalid organizer URLs or out-of-range coordinates were found in the remaining dataset.
+- The rolling 121-day map range now runs from December 22, 2026 through April 22, 2027.
