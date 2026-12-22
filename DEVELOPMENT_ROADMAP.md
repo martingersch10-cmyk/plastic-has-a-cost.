@@ -182,3 +182,16 @@ Do not implement in the current static GitHub Pages release:
 5. Do not claim a feature is complete until it has been checked on the live site.
 6. Ask before major changes to the site's design, mission or technical direction; proceed with routine maintenance and QA.
 7. Keep the project lean: do not add a feature merely because it is technically possible.
+
+
+## Additional static QA — 22 December 2026
+
+- [x] Rechecked all 11 HTML pages: each has exactly one H1, a page title and a meta description.
+- [x] Checked duplicate element IDs, in-page fragment targets and external links opening in a new tab; no issues were found in these checks.
+- [x] Confirmed shared JavaScript passes `node --check`.
+- [x] Confirmed the static pages do not currently load advertising, analytics or tag-manager scripts. No visitor tracking was enabled during this work.
+- [x] Added Open Graph title and description metadata to News, Data & Research, Organizations, Campaigns and Standards pages to improve social sharing previews.
+- [x] Updated the repository README to reflect the lean founder + AI + trusted-adult operating model and the publication-first strategy.
+- [ ] External link destinations still need manual review; automated/static checks do not prove that third-party pages are reachable or that their content remains current.
+- [ ] Visual browser checks, live map interaction, keyboard-only testing and screen-reader testing remain outstanding.
+- [ ] Advertising provider eligibility, account ownership, privacy/cookie requirements and legal disclosures must be reviewed with trusted adult support before any advertising scripts are activated.
