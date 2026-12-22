@@ -127,7 +127,7 @@
           const date=document.createElement('p'); date.textContent=formatDate(event.date)+' · '+event.time;
           const place=document.createElement('p'); place.textContent=event.city+', '+event.country;
           const org=document.createElement('p'); org.textContent=event.org;
-          const a=document.createElement('a'); a.href=event.url; a.target='_blank'; a.rel='noopener noreferrer'; a.textContent='Organizer details / registration ↗';
+          const a=document.createElement('a'); a.href=event.url; a.target='_blank'; a.rel='noopener noreferrer'; a.textContent='Organizer details / registration';
           article.append(status,h,date,place,org); if(event.note){const note=document.createElement('p');note.textContent=event.note;article.append(note);} article.append(a); list.append(article);
           if(map) {
             const pinTier=color==='red'?'red':color==='yellow'?'yellow':'green'; const pinIcon=L.divIcon({className:'cleanup-pin-wrap',html:`<span class="cleanup-pin ${pinTier}\" style=\"display:block;width:32px;height:44px;border:0;border-radius:0;box-shadow:none;background:transparent\""><svg viewBox="0 0 32 44" aria-hidden="true" focusable="false"><path class="cleanup-pin-shape" d="M16 1C7.72 1 1 7.72 1 16c0 11.1 15 27 15 27s15-15.9 15-27C31 7.72 24.28 1 16 1Z"/></svg></span>`,iconSize:[32,44],iconAnchor:[16,43],popupAnchor:[0,-39]}); const marker=L.marker([event.lat,event.lon],{icon:pinIcon}).addTo(markerLayer);
