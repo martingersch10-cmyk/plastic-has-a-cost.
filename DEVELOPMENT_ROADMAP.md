@@ -30,8 +30,9 @@ This roadmap focuses on what can realistically be built with AI assistance, the 
 - [x] Static local-link audit: no broken local file links or missing local fragment targets were found in the checked pages. — AI + user
 - [x] Document structure audit: all checked pages have a language attribute and exactly one H1; checked images have alt attributes. — AI + user
 - [x] JavaScript syntax check passed with Node.js. — AI + user
-- [x] Added four source-linked environmental indicator records and expanded the public source list to 19 entries. — AI + user
+- [x] Added four source-linked environmental indicator records and expanded the public source list to 21 entries. — AI + user
 - [x] Rechecked the four featured indicators and three current news briefs against their linked UNEP, OECD, NOAA, FAO, IUCN and Audubon source pages. — AI + user
+- [x] Added direct UNEP and WHO references for microplastic pathways and the current human-health evidence gap; revised the related educational copy to avoid overstating what is known. — AI + user
 - [x] Added three dated curated environmental news briefs with original publisher links. — AI + user
 - [x] Added six researched organization preview profiles with an explicit no-endorsement/no-verification notice. — AI + user
 
