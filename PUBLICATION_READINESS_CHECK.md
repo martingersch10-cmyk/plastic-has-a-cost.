@@ -27,3 +27,35 @@ Scope: static repository inspection; this is not a legal review, accessibility c
 2. Review external links and the cleanup event records with outstanding details.
 3. Review privacy, cookie, advertising disclosure and publisher eligibility requirements with trusted adult support and qualified advice where needed.
 4. Only then decide whether to apply to an advertising provider and enable any ad code.
+
+## Follow-up QA — 22 December 2026
+
+### Static and live-content checks
+
+- All 11 public HTML pages returned successfully during live content checks.
+- Each public page has exactly one H1, a document title and a non-empty meta description.
+- No duplicate HTML IDs, missing local file targets or broken in-page fragment targets were found in the repository-wide static link audit.
+- All inspected links using `target="_blank"` include `rel="noopener"` or `rel="noreferrer"`.
+- The shared JavaScript file and the inline JavaScript block on `solutions.html` pass Node.js syntax checks.
+- The two shared CSS files have balanced opening and closing braces. This is a basic structural check, not a full CSS parser or visual rendering test.
+
+### Cleanup map and organizer links
+
+- The cleanup dataset now contains **38 records**: 26 verified listings and 12 retained with explicit notes about incomplete or provisional logistics.
+- All 38 records have the required fields, valid ISO dates within the rolling 121-day window, valid coordinate ranges, HTTPS organizer URLs and unique event identities.
+- All 23 unique organizer URLs returned readable pages in live content checks. This confirms reachability, not necessarily current registration availability for every event.
+- One stale Heal the Bay listing was removed after its linked page was confirmed to belong to the 2026 Earth Month calendar rather than a confirmed 2027 event. The removal and updated totals are documented in `CLEANUP_MAP_AUDIT.md`.
+
+### Deployment and known warning
+
+- GitHub Pages deployment for commit `ab7de9484edbdbe7a3dd50398cdbe0610ef32b0d` completed successfully.
+- The build reports a non-blocking Node.js 20 deprecation warning for `actions/upload-artifact@v4`; GitHub currently forces that action to run on Node.js 24. The workflow itself has not been changed in this QA pass.
+
+### Still requires browser or human review
+
+- Desktop, iPhone and tablet visual layout checks.
+- Interactive map rendering, pin placement, popups, filters and map fallback behavior in a real browser.
+- Keyboard-only navigation, focus visibility, Escape-key behavior and screen-reader checks.
+- Final visual confirmation of the source-page disclaimer contrast and other dark-section text.
+
+Shotlane was connected but had no remaining credits during this QA pass. No paid alternative browser or accessibility service was used. These checks do not constitute WCAG certification or a full cross-browser test.
