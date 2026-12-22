@@ -53,7 +53,12 @@
       ['Home',siteRoot+'index.html'],['News',siteRoot+'news.html'],['Plastic Pollution',siteRoot+'problem.html'],
       ['Wildlife & Biodiversity',siteRoot+'wildlife.html'],['Climate Change',siteRoot+'climate.html'],
       ['Sustainable Living & Take Action',siteRoot+'solutions.html'],['Organizations',siteRoot+'organizations.html'],
-      ['Campaigns',siteRoot+'campaigns.html'],['Data & Research',siteRoot+'research.html'],['Standards & Privacy',siteRoot+'standards.html']
+      ['Campaigns',siteRoot+'campaigns.html'],['Data & Research',siteRoot+'research.html'],['Standards & Privacy',siteRoot+'standards.html'],
+      ['Plastic Pollution in Our Oceans',siteRoot+'articles/ocean-plastic.html'],
+      ['How Plastic Affects Marine Wildlife',siteRoot+'articles/marine-wildlife.html'],
+      ['The Hidden Problem of Microplastics',siteRoot+'articles/microplastics.html'],
+      ['Ghost Nets and Lost Fishing Gear',siteRoot+'articles/ghost-gear.html'],
+      ['Solutions to Ocean Plastic Pollution',siteRoot+'articles/ocean-plastic-solutions.html']
     ];
     let index = [];
     Promise.all(pages.map(async ([label,url]) => {
