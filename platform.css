@@ -70,3 +70,8 @@
 
 /* Accessibility: retain a light kicker on dark page-hero backgrounds. */
 .platform-page-hero .platform-kicker{color:#a8e4e1!important}
+
+
+/* Prevent Leaflet map panes from painting over the sticky site header. */
+.site-header{position:sticky;top:0;z-index:1000!important;isolation:isolate}
+.global-map-layout,#global-map{position:relative;z-index:0;isolation:isolate}
