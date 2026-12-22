@@ -48,3 +48,10 @@
 .section-heading-row>p,.intro-text,.wildlife-card p,.action-card p,.source-item p{color:#526873}
 .inline-link,.research-link,.source-item a{color:#0d665f}
 .action-number,.source-item>span{color:#17665f}
+/* Accessibility: preserve readable contrast on dark and tinted legacy sections. */
+.section-kicker.light-kicker{color:#a8e4e1}
+.climate-section .page-heading em{color:#a8e4e1}
+.solutions.section h2 em{color:#17665f}
+.cleanup-note{color:#526873}
+.banner-kicker{color:#17665f}
+.banner-right p{color:#405c60}
