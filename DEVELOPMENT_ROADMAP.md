@@ -19,7 +19,8 @@ This roadmap focuses on what can realistically be built with AI assistance, the 
 ### Completed in the current implementation pass
 - [x] Replaced circular cleanup markers with solid teardrop SVG pins on both maps, retaining the red/yellow/green date tiers and existing event interactions. — AI + user
 - [x] Rechecked the Coney Island Community Beach Cleanup against the official OnePA listing. The page confirms 24 January 2027, 8:00–11:00 a.m. SGT and a registration closing date of 24 January; it does not publish a precise beach meeting point. The event remains marked as an approximate island locator, not a verified exact meetup. — AI + user
-- [x] Rendered all 11 public pages on desktop (1280px) and iPhone (393px). All returned HTTP 200 with no broken images, horizontal overflow, clipped/overlapping text or undersized tap targets. Contrast issues found in the first pass were corrected and retested; the final targeted checks for the climate and full cleanup pages also passed. — AI + user
+- [x] Rendered all 11 public pages on desktop (1280px) and iPhone (393px). All returned HTTP 200 with no broken images, horizontal overflow, clipped/overlapping text or undersized tap targets. The homepage, cleanup page and climate page also passed iPad-width checks. — AI + user
+- [~] Contrast issues identified in the automated checks were corrected. The final source-page disclaimer color override was published after the last screenshot scan and needs one final visual confirmation. — AI + user
 - [x] Added semantic page-level H1 headings to the five legacy educational pages while preserving their visual scale. — AI + user
 - [x] Improved mobile navigation keyboard behavior: Escape closes the menu/search panel, and selecting a navigation link closes the menu. — AI + user
 - [x] Preserved visible keyboard focus and reduced-motion CSS support. — AI + user
@@ -49,7 +50,7 @@ The live-site HTTP checks and static source checks do not replace visual, usabil
 
 ### Site quality and reliability
 - [~] Static local-link and fragment audit found no missing internal targets; finish manual review of external links that block automated checks. — AI + user
-- [~] Desktop and iPhone layout checks passed; add a tablet-width review. — AI + user
+- [~] Desktop and iPhone checks passed across all 11 pages. iPad checks passed on the homepage, cleanup page and climate page; the remaining pages still need tablet review. — AI + user
 - [ ] Check keyboard navigation, visible focus, heading order, landmarks and form labels. — AI + user
 - [ ] Test with a screen reader and browser zoom; record known issues. — AI + user
 - [ ] Improve map semantics and ensure the event list is a usable alternative to the map. — AI + user
