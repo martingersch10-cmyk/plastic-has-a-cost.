@@ -1,0 +1,33 @@
+/* Documentary image treatment for the five research explainers. */
+.article-image-figure {
+  margin: 1.5rem 0 2rem;
+  overflow: hidden;
+}
+.article-image-figure img {
+  display: block;
+  width: 100%;
+  max-height: 460px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #e8f0f3;
+}
+.article-image-figure figcaption {
+  margin-top: .65rem;
+  color: #607780;
+  font-size: .84rem;
+  line-height: 1.55;
+}
+.article-image-figure .image-credit {
+  display: block;
+  margin-top: .25rem;
+  font-size: .78rem;
+}
+.article-image-figure a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+@media (max-width: 640px) {
+  .article-image-figure { margin: 1.15rem 0 1.5rem; }
+  .article-image-figure img { aspect-ratio: 4 / 3; border-radius: 12px; }
+}
