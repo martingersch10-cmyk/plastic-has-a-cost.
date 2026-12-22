@@ -265,7 +265,8 @@ Prefer free or low-cost tools. AI can help research, draft, code, test and organ
 - Review sources, statistics, article quality and editorial consistency.
 - Confirm contact, standards and privacy information match actual practices.
 
-### Phase 2 — Prepare responsible advertising (after an established audience)
+### Phase 2 — Deferred monetization review (only after Phase 3 establishes an audience)
+- This is not a launch prerequisite and should not delay publication.
 - Do not research advertising providers until the website has an established audience.
 - Design a small number of labelled ad placements.
 - Research current advertising-network eligibility and requirements.

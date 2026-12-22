@@ -117,7 +117,9 @@ These are the user's controlling decisions for the next planning stage. They sup
 - [ ] Prepare a small first group of thoroughly researched articles rather than publishing at high volume.
 - [ ] Review contact, standards, privacy and editorial information so it accurately describes current practices.
 
-## Phase 2 — Monetization research (after an established audience)
+## Phase 2 — Deferred monetization research (only after Phase 3 establishes an audience)
+
+This phase is not a launch prerequisite. Do not begin it until the audience-building work in Phase 3 has established a meaningful audience.
 
 ### Research and adult-supported setup
 - [ ] Begin advertising-provider research only after the website has an established audience; this is deliberately deferred. — AI + user
