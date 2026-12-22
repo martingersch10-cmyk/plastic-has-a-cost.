@@ -34,6 +34,13 @@ The order of priority is:
 
 ### Completed in the current implementation pass
 - [x] Replaced circular cleanup markers with solid teardrop SVG pins on both maps, retaining the red/yellow/green date tiers and existing event interactions. — AI + user
+- [x] Fixed the homepage map loading placeholder so it clears after event data loads. — AI + user
+- [x] Reduced map pins to 24×33 px without changing event coordinates, date-tier colors or map drag behavior. — AI + user
+- [x] Confirmed GitHub Pages deployment for commit `1afcad583c6eefab03eb00b5f01f8461cd2055cb` completed successfully on 22 December 2026. — AI + user
+- [x] Fixed the homepage map loading placeholder so it clears after event data loads. — AI + user
+- [x] Reduced map pins to 24×33 px without changing coordinates, colors, anchors or map drag behavior. — AI + user
+- [x] Corrected malformed inline pin/card style markup found during follow-up source inspection; cleanup event cards retain their normal card styling. — AI + user
+- [x] Confirmed GitHub Pages build for commit `1afcad583c6eefab03eb00b5f01f8461cd2055cb` completed successfully on 22 December 2026. — AI + user
 - [x] Rechecked the Coney Island Community Beach Cleanup against the official OnePA listing. The page confirms 24 January 2027, 8:00–11:00 a.m. SGT and a registration closing date of 24 January; it does not publish a precise beach meeting point. The event remains marked as an approximate island locator, not a verified exact meetup. — AI + user
 - [x] Rendered all 11 public pages on desktop (1280px) and iPhone (393px). All returned HTTP 200 with no broken images, horizontal overflow, clipped/overlapping text or undersized tap targets. The homepage, cleanup page and climate page also passed iPad-width checks. — AI + user
 - [~] Contrast issues identified in automated checks were corrected. The final source-page disclaimer color override was published after the last screenshot scan and needs one final visual confirmation. — AI + user
@@ -41,7 +48,7 @@ The order of priority is:
 - [x] Improved mobile navigation keyboard behavior: Escape closes the menu/search panel, and selecting a navigation link closes the menu. — AI + user
 - [x] Preserved visible keyboard focus and reduced-motion CSS support. — AI + user
 - [x] Added screen-reader labels and a text-list alternative description for the cleanup map. — AI + user
-- [x] Audited and refreshed the cleanup feed; 39 upcoming records remain in the four-month window, including 27 verified records and 12 clearly flagged for outstanding meeting-point or confirmation details. — AI + user
+- [x] Audited and refreshed the cleanup feed; 38 upcoming records remain in the four-month window, including 26 verified records and 12 clearly flagged for outstanding meeting-point or confirmation details. — AI + user
 - [x] Checked 23 unique organizer URLs used by the remaining event records. Some sites block automated access or return a gateway error; these require human review and are not treated as confirmed cancellations. — AI + user
 - [x] Checked all 11 public HTML pages: they returned HTTP 200 in the live-site check. — AI + user
 - [x] Static local-link audit: no broken local file links or missing local fragment targets were found in the checked pages. — AI + user
@@ -71,7 +78,7 @@ The order of priority is:
 ### Content and credibility
 - [ ] Review factual claims on the education pages against their cited sources.
 - [ ] Check that statistics include context, units, dates, geographic scope and source.
-- [ ] Recheck the 39 current cleanup records; resolve or clearly retain warnings for the 12 records with outstanding details.
+- [ ] Recheck the 38 current cleanup records; resolve or clearly retain warnings for the 12 records with outstanding details.
 - [ ] Remove or label expired, uncertain, recurring or unconfirmed listings.
 - [ ] Ensure organization and campaign pages do not imply live verification, enrollment or measured impact.
 - [ ] Ensure news and research pages do not display invented placeholder articles or data.

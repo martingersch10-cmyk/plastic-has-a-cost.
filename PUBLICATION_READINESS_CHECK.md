@@ -59,3 +59,21 @@ Scope: static repository inspection; this is not a legal review, accessibility c
 - Final visual confirmation of the source-page disclaimer contrast and other dark-section text.
 
 Shotlane was connected but had no remaining credits during this QA pass. No paid alternative browser or accessibility service was used. These checks do not constitute WCAG certification or a full cross-browser test.
+
+
+### Follow-up implementation check — 22 December 2026
+
+- GitHub Pages build for commit `1afcad583c6eefab03eb00b5f01f8461cd2055cb` completed successfully (`built`).
+- Both cleanup maps now use 24×33 px teardrop pins. Event coordinates, date-tier colors, popup anchors and map drag behavior were not changed by the size adjustment.
+- Follow-up source inspection found malformed inline style text in the pin wrapper and a cleanup-card class assignment. These were corrected so the pin wrapper carries the size override and event cards retain their standard card classes.
+- Node.js syntax checks pass for `script.js` and the inline JavaScript in `solutions.html` after the correction.
+- This source-level check does not replace a real-browser visual and interaction test. The visual appearance, map dragging, zoom behavior, popup placement and filter interactions still need a user-side check on the deployed site.
+
+
+### Follow-up deployment check — 22 December 2026
+
+- GitHub Pages build for commit `1afcad583c6eefab03eb00b5f01f8461cd2055cb` completed successfully (`built`).
+- The current cleanup dataset contains 38 unique event records (26 verified and 12 retained with explicit outstanding-detail notes), dated 27 December 2026 through 17 April 2027.
+- The latest map-pin size adjustment is 24×33 px. It preserves the existing event coordinates, red/yellow/green date tiers and map drag behavior.
+- Node.js syntax checks pass for `script.js` and the inline JavaScript in `solutions.html`.
+- This source-level check does not replace a real-browser visual and interaction test. Pin appearance, zoom anchoring, popup placement, map dragging and filter behavior still need confirmation on the deployed site.
