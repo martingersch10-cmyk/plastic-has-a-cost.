@@ -71,3 +71,11 @@
 .cleanup-card.tier-red{border-left-color:#df4b4b}
 .cleanup-card.tier-yellow{border-left-color:#e5b52d}
 .cleanup-card.tier-green{border-left-color:#319b67}
+
+
+/* Sustainable Living map: preserve SVG teardrop pins against the shared platform stylesheet. */
+#cleanup-map-view .cleanup-pin-wrap .cleanup-pin,
+#cleanup-map-view .cleanup-pin-wrap .cleanup-pin.red,
+#cleanup-map-view .cleanup-pin-wrap .cleanup-pin.yellow,
+#cleanup-map-view .cleanup-pin-wrap .cleanup-pin.green{display:block!important;width:24px!important;height:33px!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+#cleanup-map-view .cleanup-pin-wrap .cleanup-pin svg{display:block!important;width:100%!important;height:100%!important;overflow:visible}
