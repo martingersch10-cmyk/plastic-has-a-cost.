@@ -78,4 +78,4 @@
 
 /* Shared header logo: optically centered P with a small moon below the circle. */
 .site-header .brand-mark{position:relative;display:grid;place-items:center;line-height:1;text-align:center;text-indent:1px}
-.site-header .brand-mark span{position:absolute;left:68%;right:auto;bottom:-8px;transform:translateX(-50%);line-height:1;font-size:.72em;text-indent:0}
+.site-header .brand-mark span{position:absolute;left:50%;right:auto;bottom:-7px;transform:translateX(-50%);line-height:1;font-size:.72em;text-indent:0}
