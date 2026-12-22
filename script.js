@@ -104,6 +104,8 @@
       const events=JSON.parse(match[1]);
       const countries=[...new Set(events.map(e=>e.country))].sort();
       countries.forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;country.append(o);});
+      // Remove the static loading message once event data has loaded and map setup is beginning.
+      mapEl.querySelectorAll('.map-loading').forEach(node=>node.remove());
       const map=window.L ? L.map(mapEl,{scrollWheelZoom:false}).setView([22,0],2) : null;
       if (map) L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);
       const markerLayer=map ? L.layerGroup().addTo(map) : null;
