@@ -86,3 +86,9 @@
 - Several events explicitly require a parent/guardian or adult accompaniment for volunteers under 18; those requirements are included in the relevant map notes.
 - Events with pending meeting-point details remain clearly marked as approximate or provisional rather than presented as exact directions.
 - The six Deauville entries should only be restored after the organizer publishes an accessible page confirming each date.
+
+## Follow-up check — 22 December 2026
+
+- Rechecked the Coney Island Community Beach Cleanup against the official OnePA event page. It confirms 24 January 2027, 8:00–11:00 a.m. Singapore time, organizer Punggol Gems RN and a registration closing date of 24 January 2027. OnePA does not publish a precise beach meeting point on the public page; vacancies and pricing require the event's booking flow.
+- The Coney Island record was already present in the 39-event dataset; it was not duplicated. Its map note now states the confirmed date/time and registration close while retaining the approximate island locator warning.
+- Both maps now use solid teardrop SVG pins instead of circular markers. Event coordinates, event data, popups, filters and red/yellow/green timing tiers are unchanged.

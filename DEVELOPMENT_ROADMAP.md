@@ -1,6 +1,6 @@
 # Plastic Has a Cost — Practical Development Roadmap
 
-Updated: 20 December 2026
+Updated: 22 December 2026
 
 This roadmap focuses on what can realistically be built with AI assistance, the user's own work and parent/guardian support where needed. It avoids assuming access to professional developers, lawyers, consultants or significant funding.
 
@@ -14,48 +14,52 @@ This roadmap focuses on what can realistically be built with AI assistance, the 
 - **Later:** defer until the site, audience, skills or infrastructure justify it.
 - **External review:** do not launch the sensitive feature without appropriate qualified review.
 
-## Progress log — 20 December 2026
+## Progress log — 22 December 2026
 
 ### Completed in the current implementation pass
+- [x] Replaced circular cleanup markers with solid teardrop SVG pins on both maps, retaining the red/yellow/green date tiers and existing event interactions. — AI + user
+- [x] Rechecked the Coney Island Community Beach Cleanup against the official OnePA listing. The page confirms 24 January 2027, 8:00–11:00 a.m. SGT and a registration closing date of 24 January; it does not publish a precise beach meeting point. The event remains marked as an approximate island locator, not a verified exact meetup. — AI + user
+- [x] Rendered all 11 public pages on desktop (1280px) and iPhone (393px). All returned HTTP 200 with no broken images, horizontal overflow, clipped/overlapping text or undersized tap targets. Contrast issues found in the first pass were corrected and retested; the final targeted checks for the climate and full cleanup pages also passed. — AI + user
 - [x] Added semantic page-level H1 headings to the five legacy educational pages while preserving their visual scale. — AI + user
 - [x] Improved mobile navigation keyboard behavior: Escape closes the menu/search panel, and selecting a navigation link closes the menu. — AI + user
 - [x] Preserved visible keyboard focus and reduced-motion CSS support. — AI + user
 - [x] Added screen-reader labels and a text-list alternative description for the cleanup map. — AI + user
-- [x] Retired 12 past-dated cleanup records; 42 records dated today or later remain in the four-month feed. — AI + user
+- [x] Audited and refreshed the cleanup feed; 39 upcoming records remain in the four-month window, including 27 verified records and 12 clearly flagged for outstanding meeting-point or confirmation details. — AI + user
 - [x] Checked 23 unique organizer URLs used by the remaining event records. Some sites block automated access or return a gateway error; these require human review and are not treated as confirmed cancellations. — AI + user
 - [x] Checked all 11 public HTML pages: they returned HTTP 200 in the live-site check. — AI + user
 - [x] Static local-link audit: no broken local file links or missing local fragment targets were found in the checked pages. — AI + user
 - [x] Document structure audit: all checked pages have a language attribute and exactly one H1; checked images have alt attributes. — AI + user
 - [x] JavaScript syntax check passed with Node.js. — AI + user
 - [x] Added four source-linked environmental indicator records and expanded the public source list to 19 entries. — AI + user
+- [x] Rechecked the four featured indicators and three current news briefs against their linked UNEP, OECD, NOAA, FAO, IUCN and Audubon source pages. — AI + user
 - [x] Added three dated curated environmental news briefs with original publisher links. — AI + user
 - [x] Added six researched organization preview profiles with an explicit no-endorsement/no-verification notice. — AI + user
 
 ### Still outstanding
-- [ ] Render and inspect desktop and mobile screenshots, including the open mobile navigation state. — Browser test connection pending
+- [x] Render and inspect desktop and iPhone screenshots for all 11 public pages. The open-menu keyboard/focus sequence still needs a manual test. — AI + user
 - [ ] Manually test keyboard-only navigation and a screen reader. — AI + user
 - [ ] Manually verify the event details and dates on organizer pages that block automated requests or show provisional information. — AI + user
 - [ ] Check external links that reject automated requests; an HTTP 403 does not prove a link is broken. — AI + user
-- [ ] Test the live map interaction, filters, popup links and fallback state in a real browser. — Browser test connection pending
+- [ ] Manually test live map interaction, filters, popup links and the map fallback state in a real browser. — AI + user
 
 The live-site HTTP checks and static source checks do not replace visual, usability, screen-reader or full accessibility testing. No WCAG conformance claim is made.
 
 ## Phase 1 — Public website foundation
 
 ### Site quality and reliability
-- [ ] Audit every page for broken internal and external links. — AI + user
-- [ ] Check mobile layout at common phone and tablet widths. — AI + user
+- [~] Static local-link and fragment audit found no missing internal targets; finish manual review of external links that block automated checks. — AI + user
+- [~] Desktop and iPhone layout checks passed; add a tablet-width review. — AI + user
 - [ ] Check keyboard navigation, visible focus, heading order, landmarks and form labels. — AI + user
 - [ ] Test with a screen reader and browser zoom; record known issues. — AI + user
 - [ ] Improve map semantics and ensure the event list is a usable alternative to the map. — AI + user
 - [ ] Check reduced-motion behavior and text/contrast readability. — AI + user
-- [ ] Check JavaScript errors and map fallback behavior. — AI + user
+- [~] Live page checks and Node syntax check passed without reported JavaScript errors; manually test the map fallback state. — AI + user
 - [ ] Review page titles, descriptions, navigation consistency and search behavior. — AI + user
 
 ### Content quality
 - [ ] Review every factual claim on the education pages against the cited source. — AI + user
 - [ ] Check that every statistic includes context, unit, date and source. — AI + user
-- [ ] Review the 54 existing cleanup records for current dates, organizer links, location accuracy and clear event status. — AI + user
+- [~] Maintain and recheck the 39 current cleanup records for date changes, organizer links, location accuracy and clear event status; 12 records remain flagged for outstanding details. — AI + user
 - [ ] Remove or label expired, uncertain, recurring or unconfirmed listings. — AI + user
 - [ ] Ensure organization and campaign pages do not imply live verification, enrollment or measured impact. — AI + user
 - [ ] Ensure news and research pages do not display invented placeholder articles or data. — AI + user
