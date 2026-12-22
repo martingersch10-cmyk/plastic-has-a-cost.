@@ -77,3 +77,17 @@ Shotlane was connected but had no remaining credits during this QA pass. No paid
 - The latest map-pin size adjustment is 24×33 px. It preserves the existing event coordinates, red/yellow/green date tiers and map drag behavior.
 - Node.js syntax checks pass for `script.js` and the inline JavaScript in `solutions.html`.
 - This source-level check does not replace a real-browser visual and interaction test. Pin appearance, zoom anchoring, popup placement, map dragging and filter behavior still need confirmation on the deployed site.
+
+
+### Repository-wide static recheck — 22 December 2026
+
+The current `main` branch was rechecked across all 11 public HTML pages:
+
+- All 11 pages have a language attribute, document title, non-empty meta description and exactly one H1.
+- No duplicate IDs, missing local file targets or missing local fragment targets were found.
+- All inspected images have `alt` attributes.
+- All links using `target="_blank"` include `rel="noopener"` or `rel="noreferrer"`.
+- `script.js` and the inline JavaScript on `solutions.html` pass `node --check`.
+- `styles.css` and `platform.css` have balanced braces (225/225 and 154/154 respectively); this is only a basic structural check, not full CSS validation.
+
+These checks do not test visual rendering, keyboard or screen-reader usability, external-link accuracy, or live map behavior. Those remain open for browser and human review.
