@@ -65,7 +65,7 @@
 
 /* Optically center the P; set the teal moon just below the circular mark. */
 .brand-mark{position:relative;display:grid;place-items:center;line-height:1;text-align:center;text-indent:1px}
-.brand-mark span{position:absolute;left:50%;right:auto;bottom:-7px;transform:translateX(-50%);line-height:1;font-size:.72em;text-indent:0}
+.brand-mark span{position:absolute;left:50%;right:auto;bottom:-15px;transform:translateX(-50%);line-height:1;font-size:.72em;text-indent:0}
 
 /* Keep cleanup-list stripes synchronized with the event date tier. */
 .cleanup-card.tier-red{border-left-color:#df4b4b}
