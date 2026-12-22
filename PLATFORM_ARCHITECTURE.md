@@ -2,326 +2,295 @@
 
 Updated: 22 December 2026
 
-## 1. Product direction
+## 1. Current strategic direction
 
-Plastic Has a Cost is planned as an international environmental publication and action platform. Plastic pollution remains central, with connected coverage of ocean conservation, wildlife and biodiversity, climate change, waste management and sustainable living.
+Plastic Has a Cost will begin as a lean, professional, public environmental website and publication. The immediate objective is to make the existing website trustworthy, useful, discoverable, publication-ready and prepared for responsible advertising.
 
-Long-term ambitions:
-- A credible international environmental publication.
-- A global directory and discovery platform for environmental action.
-- A sustainable media and technology business.
-- Measurable environmental and educational impact.
+The project will not begin by building a large international organization or complex technology platform. Audience and editorial credibility come first. Additional services should be introduced only when there is demonstrated demand and enough capacity to operate them responsibly.
 
-These are long-term ambitions, not claims that every capability is already operational.
+### Operating model
 
-## 2. Brand and experience
+The initial working model is intentionally small:
+
+- **Founder (the user):** sets the vision and priorities, makes project decisions, reviews work and leads the project.
+- **AI assistance:** supports research, drafting, coding, testing, documentation, planning, analytics interpretation and marketing preparation. AI does not replace accountable human review or assume legal responsibility.
+- **One trusted adult:** provides help with legal, business, financial and administrative matters that require an adult, including account ownership where required, contracts, advertising/payment arrangements and professional referrals where necessary.
+
+This is a practical support model, not a claim that AI is a legal representative, employee, director or account holder. The adult's precise legal role must be determined with appropriate advice and according to applicable law.
+
+No staff structure, advisory board, ambassador hierarchy, international chapter structure or formal governance body is required for the initial launch.
+
+## 2. Mission, audience and editorial scope
+
+Plastic Has a Cost is an independent environmental information and action website. Its central subject is plastic pollution, with connected coverage of ocean conservation, wildlife and biodiversity, climate change, waste management, sustainable living and practical environmental action.
+
+Initial audience:
+- People looking for clear, reliable environmental information.
+- Students, educators and interested members of the public.
+- People looking for legitimate cleanup events and practical ways to help.
+- Readers internationally, with English as the initial publication language.
+
+The ambition is international reach, but the launch should focus on quality and useful content rather than trying to serve every country, language and audience segment equally from day one.
+
+Editorial principles:
+- Prefer fewer, thoroughly researched articles over high-volume publishing.
+- Link directly to original research, institutional reports and primary sources.
+- Explain uncertainty, methodology, dates and limitations.
+- Distinguish original editorial content from summaries of other publishers' work.
+- Correct errors transparently.
+- Keep advertising and sponsorship separate from editorial decisions.
+- Never invent statistics, events, partnerships, endorsements or impact results.
+
+## 3. Brand and website experience
 
 - Brand palette: deep navy #082B45, ocean blue #087EAA, turquoise #28B8B0, ice white #F1F8FA.
-- Modern sans-serif typography, clean editorial layouts and relevant, properly licensed ocean and wildlife imagery.
+- Professional, clean, modern editorial design with relevant and properly licensed imagery.
 - Main navigation: Home; News; The Issue; Take Action; Sustainable Living; Data & Research.
-- Homepage journey: discover → participate → connect → learn → stay informed.
-- Emotional, action-oriented hero followed immediately by the Global Cleanup Map.
-- Visually rich, interactive experience, while keeping navigation and essential information understandable.
-- Mobile-first website; a native app is not an initial requirement.
-- Homepage may show regionally relevant information and optional recommendations as these capabilities become available.
-- Language selector and browser-language suggestion are planned. English is the first publication language; translations should be introduced progressively and reviewed for important content.
-- Regional pages and local contributions should be introduced as reliable sources and partnerships become available.
+- The Global Cleanup Map remains a central feature of the public website.
+- Mobile-first layouts, clear navigation, readable content and accessible alternatives to interactive elements.
+- English is the launch language. Additional languages can be considered after the English publication is stable and translations can be reviewed.
+- Avoid unnecessary features, visual clutter and complex navigation.
 
-## 3. Accessibility
+## 4. Initial public website scope
+
+The initial product is a static, public-facing website hosted on GitHub Pages.
+
+Keep and improve:
+- Homepage and clear explanation of the mission.
+- Educational pages about plastic pollution, wildlife, climate and solutions.
+- News and carefully researched articles.
+- Public source register and research explanations.
+- Read-only Global Cleanup Map and event list with organizer links.
+- Public environmental organization information where the facts can be checked.
+- Campaign and action information that does not imply unbuilt registration or tracking services.
+- Contact and standards information that accurately describes current practices.
+
+The public website should not imply that planned features are already operational. Do not display invented registrations, accounts, impact totals, organization verification, endorsements or audience figures.
+
+## 5. Advertising and monetization at launch
+
+Advertising readiness is now an early priority, but ads must not be activated until the provider's eligibility rules, account ownership, privacy requirements and applicable legal obligations have been checked with adult support.
+
+### Initial advertising model
+
+- Begin with a small number of clearly labelled advertising placements.
+- Keep ads visually distinct from editorial content.
+- Do not allow advertisers to determine article conclusions, research findings, event verification or organization descriptions.
+- Avoid intrusive pop-ups, deceptive layouts, excessive ad density and placements that obstruct navigation or accessibility.
+- Do not accept advertisements for products or services that conflict with the site's environmental standards or are otherwise inappropriate for the audience.
+- Maintain a simple written advertising and sponsorship disclosure policy.
+- Clearly identify paid or sponsored content; never disguise it as independent editorial coverage.
+
+Potential first revenue channel:
+- Apply to a suitable advertising network once the website and publisher account meet its current eligibility requirements.
+
+Possible later revenue channels, only when the project is ready:
+- Direct sponsorships with transparent terms and editorial-independence safeguards.
+- Carefully reviewed affiliate links with clear disclosures.
+- Grants or donations if a suitable legal and administrative arrangement exists.
+
+Do not assume any provider will approve the site or that traffic will immediately produce meaningful revenue. Advertising income depends on approval, audience, geography, content, ad demand and provider terms. No revenue forecast should be presented as guaranteed.
+
+### Advertising implementation requirements
+
+Before activation:
+1. Select placements that fit the existing page layouts and work on mobile.
+2. Confirm the ad provider's current age, account ownership, publisher, content and traffic requirements.
+3. Have the trusted adult assist with any account, contract, tax or payment steps that require an adult.
+4. Review privacy notices, cookies, tracking technologies, consent requirements and disclosures for the locations served.
+5. Add clear advertising and sponsored-content disclosures.
+6. Test page speed, mobile layout, accessibility and user experience with ads enabled.
+7. Monitor ad quality and remove inappropriate or misleading ads where the provider allows.
+
+Do not insert ad-network scripts or collect advertising identifiers before the required privacy and consent approach is ready. Do not promise that a generic cookie banner alone makes a site legally compliant.
+
+## 6. Audience development
+
+The immediate growth strategy should be sustainable and manageable:
+
+- Search engine optimization: descriptive page titles, useful headings, internal links, fast pages, accurate metadata and source-rich evergreen content.
+- Social media: begin with a small number of channels that can be maintained consistently. Reuse article research to create short educational posts and explainers.
+- Editorial consistency: publish a realistic schedule, prioritizing accuracy over frequency.
+- Sharing: make articles and cleanup-event information easy to share.
+- Partnerships: develop informal content and awareness relationships where there is a clear mutual benefit, without creating a formal partner-management system.
+- Analytics: begin with simple, privacy-conscious measures such as page visits, popular content, referral sources and search performance.
+
+Do not build a complicated marketing dashboard before there is enough traffic to make it useful. Do not buy followers, fabricate engagement or use misleading environmental claims.
+
+Newsletter subscriptions may be considered later, once the publishing cadence, suitable provider, consent process and adult-supported account arrangements are ready.
+
+## 7. Legal, privacy and user protection
+
+The website should collect as little personal information as possible.
+
+For the initial public website:
+- Do not create user accounts or collect passwords.
+- Do not collect volunteer registration details or participant lists.
+- Do not provide public discussion boards, direct messaging or user uploads.
+- Do not solicit personal information from children through the site.
+- Use a contact method that does not unnecessarily expose personal information.
+- Review third-party services, analytics, advertising scripts and embedded content before enabling them.
+- Publish accurate privacy, cookie, advertising and contact disclosures appropriate to the site's actual operation and applicable jurisdictions.
+
+The trusted adult should help identify when qualified legal, tax, privacy or business advice is required. AI-generated policies and checklists are drafts for review, not legal advice, certification or proof of compliance. If a legal requirement cannot be checked adequately, defer the affected feature or monetization activity rather than guessing.
+
+## 8. Technical architecture
+
+### Current hosting
+
+The existing public site is a static HTML/CSS/JavaScript project hosted on GitHub Pages.
+
+This is sufficient for the initial strategy:
+- Public editorial and educational pages.
+- Public source lists and research summaries.
+- Read-only cleanup event data and map.
+- Public organization and campaign information.
+- Basic SEO, navigation, filters and lightweight analytics where privacy requirements permit.
+- Carefully integrated advertising after provider and privacy checks.
+
+### Keep the technology simple
+
+- Continue using GitHub Pages while it meets the site's needs.
+- Keep content and event data in maintainable project files for now.
+- Use small, focused code changes and test before publishing.
+- Do not introduce a database or server unless a real requirement makes it necessary.
+- Do not create paid subscriptions, payment processing or private user data handling in front-end code.
+- Review third-party scripts for performance, security and privacy implications.
+
+### Explicitly deferred
+
+No Supabase project or production backend is required for the current launch direction. The previously discussed Supabase architecture is paused, not an active implementation commitment.
+
+Defer:
+- Authentication and user accounts.
+- Organization applications, verification and dashboards.
+- Contributor accounts and a full editorial CMS.
+- Built-in volunteer registration, cancellation and waiting lists.
+- Private participant data and attendance management.
+- Messaging, public discussions and user-generated uploads.
+- Advanced analytics dashboards and automated data pipelines.
+- Public or paid API products.
+- Native mobile applications.
+
+These may be reconsidered only if the audience and operational need justify their cost, complexity, privacy implications and ongoing maintenance.
+
+## 9. Accessibility, performance and quality
 
 The user-selected ambition is WCAG 2.2 Level AAA wherever practical. This is a target, not a claim of certification or guaranteed conformance.
 
-The implementation should:
-- Treat WCAG 2.2 AA as a practical baseline for development and testing, while pursuing applicable AAA improvements where feasible.
-- Support keyboard navigation, visible focus, semantic headings and landmarks, screen readers, text resizing, sufficient contrast, reduced motion, captions and transcripts.
-- Provide a non-map alternative for map information, such as the event list.
-- Test pages with automated checks and manual keyboard and screen-reader review.
-- Record known limitations and fix barriers progressively.
+Practical baseline:
+- Work toward WCAG 2.2 AA for applicable pages and components.
+- Use semantic headings and landmarks, keyboard navigation, visible focus and meaningful labels.
+- Maintain readable contrast and support text resizing and reduced motion.
+- Provide text alternatives to maps and other visual information.
+- Test mobile layouts, performance, links and interactive behavior.
+- Include manual keyboard and screen-reader checks.
+- Record unresolved issues and fix barriers progressively.
 
-No accessibility level should be advertised as achieved until the relevant scope has been tested. An automated scan alone is not an accessibility audit.
+Do not claim WCAG conformance based only on an automated scan.
 
-## 4. Publication
+## 10. Feasibility and decision standard
 
-- Curated international news summaries must identify the original publisher, author/date where available, and source link; summaries must be distinguished from original reporting.
-- Original journalism may include investigations, interviews, explainers, local reporting and solutions-focused features.
-- Accuracy, source transparency and depth take priority over publishing frequency.
-- Editorial review and fact-checking precede publication. Contributors do not publish directly.
-- Contributor workflow: submit → review → edit/fact-check → publish.
-- Public contributor profiles and role labels are a later feature; credentials must not be implied unless checked.
-- Planned newsletters: Weekly Environmental Briefing and Monthly Deep Dive. Start with a simple external newsletter service only when there is a clear publishing cadence and the account/subscription arrangements are suitable.
-- Corrections should be explained transparently. A full editorial CMS is not required for the initial static publication.
-
-## 5. Global Cleanup Map and action discovery
-
-Initial, feasible scope:
-- A read-only map and event list using a small, curated set of public event records.
-- Filters for date range, event type and country where reliable fields exist.
-- Direct links to the organizer's own event information or registration page.
-- A visible reminder that dates, availability, meeting points and participation requirements can change and must be confirmed with the organizer.
-- The event list remains available if the map library or map tiles fail.
-- Event dates and links should be reviewed periodically. Past events should not be presented as upcoming.
-
-Long-term scope, not part of the initial static website:
-- Event submissions and approval queues.
-- Organizer accounts and dashboards.
-- Built-in registration, participant lists, waiting lists and notifications.
-- Event discussions, volunteer matching and personal volunteer histories.
-- Impact reports and verified participation records.
-
-These later functions require a secure backend, defined operating procedures, privacy controls and safeguarding appropriate to the users and jurisdictions involved.
-
-## 6. Organizations and campaigns
-
-Initial scope:
-- Publish researched public information about selected environmental organizations.
-- Clearly identify the source and date of profile information.
-- Do not label an organization or event as verified unless a documented review has actually occurred.
-- Campaign pages may explain initiatives, but must not display invented participation or impact totals.
-
-Later scope:
-- Organization accounts, applications and role-based dashboards.
-- Type-specific verification criteria for nonprofits/NGOs, educational institutions and other organizations.
-- Separate organization verification from event verification.
-- Organization-led and platform-led campaigns.
-- Campaign reporting that separates targets from actual results, estimates from measured values, and reviewed information from unreviewed submissions.
-- Event-focused discussions and volunteer coordination, only after moderation and safety systems exist.
-
-## 7. Data and research
-
-Initial scope:
-- Curated statistics and research explanations with original sources, publication dates, units, methods, geographic scope and limitations where available.
-- CSV and Excel downloads prepared from credible public data when the dataset's license and terms permit redistribution.
-- Basic interactive charts and country/region/time comparisons where comparable data exists.
-- Clearly distinguish peer-reviewed studies, institutional reports, preprints and working papers.
-- Do not imply that incomplete or conflicting data is definitive.
-
-Later scope:
-- Central data catalogue with historical versions and revision history.
-- Formal editorial review of data corrections.
-- Automated retrieval with human validation before publication.
-- Public API with a free basic tier and paid professional tiers, only after licensing, infrastructure, documentation and operating costs are understood.
-
-A well-sourced static research library is a valid first release; a custom database and API are not prerequisites.
-
-## 8. Governance, editorial trust and privacy
-
-- The public standards page must distinguish current practice from planned policies.
-- Sponsorship, advertising and affiliate relationships must be disclosed.
-- Payment must never determine organization verification, event verification or editorial conclusions.
-- Personal information should not be collected unless necessary for a clearly stated purpose.
-- No public private contact details, participant lists or sensitive location information.
-- Do not collect passwords, payment card details or private participant data in GitHub Pages front-end code.
-- Do not open accounts, user-generated discussions, built-in registration or user media uploads until the required backend, moderation, privacy and safeguarding arrangements are ready.
-- Do not solicit or store personal information from children through the initial static site.
-- If features serving minors are later considered, age eligibility, parental consent, event supervision, media consent, reporting and data handling must be assessed for the relevant jurisdictions before launch.
-- Privacy dashboard, consent preferences, retention controls and deletion tools are future backend features, not current capabilities.
-- Policies drafted with AI are working drafts, not legal advice, legal certification or proof of compliance.
-
-## 9. Financial model
-
-The user selected a diversified long-term revenue model:
-- Carefully selected advertising in designated areas.
-- Formal sponsorship tiers with public disclosures and editorial-independence rules.
-- Reviewed affiliate partnerships in relevant environmental categories.
-- One-time and recurring voluntary donations.
-- International grants and institutional funding.
-- Free basic organization access with optional paid advanced services later.
-- Free basic public environmental API access and paid advanced tiers later.
-- Documented allocation of revenue across operations, journalism, technology, environmental programs and reserves.
-- Occasional public financial updates initially.
-
-Initial implementation is limited to business planning and research. Do not activate payments, sponsorship contracts, affiliate agreements, grants or paid services until an appropriate adult is responsible for the arrangements and eligibility, tax, contractual and platform requirements have been checked. Do not imply donations are tax-deductible unless that status has been established.
-
-## 10. Technical architecture and current hosting
-
-The current public website is a static HTML/CSS/JavaScript project hosted on GitHub Pages.
-
-Suitable for the current hosting:
-- Public articles and educational pages.
-- Read-only organization and campaign information.
-- Public event listings and map discovery.
-- Research pages, charts and downloadable files.
-- Client-side navigation, filters and search.
-
-Not suitable to implement as production services in static front-end code:
-- Secure authentication and private user accounts.
-- Private databases and server-side access controls.
-- Event registration and participant management.
-- Moderation queues and user-generated content.
-- Payment processing, paid API keys or private user data.
-
-If these later capabilities become justified, select a managed backend and hosting service separately. Do not select a complex technology stack before the actual requirements, costs and maintenance burden are known. No specific backend vendor has yet been approved.
-
-## 11. Operational model
-
-Initial operating model:
-- One administrator coordinates the work.
-- Regular scheduled maintenance.
-- Best-effort availability; no formal uptime promise.
-- Automated error monitoring where a suitable free/low-cost service is available.
-- Test changes before publishing.
-- Define incident severity and response steps.
-- One general support contact initially.
-- Automatic regular backups where the selected service supports them; periodically verify that restoration works.
-- Select third-party services when needed and review their cost, reliability, privacy and terms before adoption.
-- Evaluate quality through performance, reliability, accessibility and user feedback.
-
-As the platform grows, separate technical, editorial, community and operational responsibilities. Do not promise response times or service levels that cannot be maintained.
-
-## 12. Feasibility standard
-
-Every feature and roadmap decision must be classified before implementation:
+Every proposed feature must fit one of these categories:
 
 1. **AI + user:** realistic to build and maintain with AI assistance and the user's own work.
-2. **AI + parent/guardian:** feasible with adult involvement for account ownership, permissions, contracts, payments or business decisions.
-3. **Later:** technically possible, but defer until there is sufficient experience, audience, budget or infrastructure.
-4. **External expertise / review:** do not launch the sensitive or regulated feature without appropriate qualified review or specialist support.
+2. **AI + trusted adult:** feasible with adult involvement for account ownership, permissions, contracts, payments or business decisions.
+3. **Later:** defer until the site, audience, skills or infrastructure justify it.
+4. **External review:** requires qualified legal, privacy, tax, security or other specialist review before launch.
 
-Prefer free or low-cost tools and the simplest implementation that meets the real need. AI can help research, draft, code, test and organize, but it cannot certify legal compliance, guarantee security, verify a scientific claim without checking its sources, or replace responsible human oversight.
+Prefer free or low-cost tools. AI can help research, draft, code, test and organize, but cannot assume legal responsibility, certify compliance, guarantee security or replace human review.
 
 ### Feasible now with AI + user
-- Static website design and implementation.
-- Public educational articles and source lists.
-- Curated public event listings and a read-only map.
-- Public organization profiles based on checked information.
-- Static research pages, charts and downloadable datasets.
-- Basic search, navigation, SEO and accessibility improvements.
-- Draft translations, with review of important content.
-- Project documentation, testing checklists and business planning.
+- Improve the existing static website.
+- Research and write source-backed educational content.
+- Maintain the public cleanup map and event list.
+- Improve SEO, mobile usability, accessibility and performance.
+- Prepare advertising placement layouts and disclosures for review.
+- Create a manageable social media and publishing plan.
+- Track basic audience measures where privacy requirements permit.
 
-### Feasible with parent/guardian involvement
-- Appropriate adult-owned accounts and service subscriptions.
-- Newsletter-provider setup where required.
-- Business registration research and adult-led decisions.
-- Contracts, sponsorships, grants, donations, affiliate or payment arrangements where age or legal capacity matters.
+### Feasible with trusted adult support
+- Advertising-network and payment/publisher account setup where age or eligibility rules require it.
+- Review of provider terms, tax and payment arrangements.
+- Business registration and contract decisions.
+- Newsletter and other third-party accounts where adult ownership or consent is required.
 
-### Defer until later
-- User accounts, dashboards and profile data.
-- Built-in event registration and participant lists.
-- User uploads, discussions, messaging and moderation.
-- Volunteer matching and personal histories.
-- Automated data pipelines and public API services.
-- Paid organization tools and commercial API tiers.
-- Native mobile application and large-scale multilingual operations.
+### External review before launch where applicable
+- Privacy, cookies, advertising tracking and international data protection obligations.
+- Terms, disclaimers and other legal policies for the actual operating website.
+- Tax, business, contracts, sponsorship and donation arrangements.
+- Any future processing of children's personal information or operation of community features.
 
-### External review before launch
-- Legal terms and privacy notices for an operating service.
-- Collection or processing of children's personal information.
-- Payment, donation, tax and contractual arrangements.
-- Security review for accounts, databases and registration.
-- Safeguarding and moderation procedures for community features involving minors.
-- Any claim of formal certification, independent audit or legal compliance.
+## 11. Phased delivery roadmap
 
-Where professional review is not currently accessible, defer the affected live feature. Do not treat an AI-generated policy or checklist as a substitute.
+### Phase 1 — Make the existing website publication-ready
+- Finish outstanding visual, content, link, accessibility and map checks.
+- Resolve or clearly label uncertain event records.
+- Ensure every public page accurately distinguishes live features from future plans.
+- Review sources, statistics, article quality and editorial consistency.
+- Confirm contact, standards and privacy information match actual practices.
 
-## 13. Phased delivery
+### Phase 2 — Prepare responsible advertising
+- Design a small number of labelled ad placements.
+- Research current advertising-network eligibility and requirements.
+- Review privacy, cookies, tracking and disclosure needs with adult support.
+- Choose an appropriate publisher-account arrangement.
+- Add ad code only after approval and privacy readiness.
+- Test mobile experience, page speed, accessibility and ad quality.
 
-### Phase 1 — Credible public website
-- Professional homepage and clear navigation.
-- Existing educational pages.
-- Global Cleanup Map and organizer-linked event list.
-- Carefully researched organization directory content.
-- News and research foundations with no invented placeholder facts.
-- Sources, editorial standards and clear descriptions of what is planned versus live.
-- Mobile-first layout and accessibility improvements.
-- Link, content, browser and manual accessibility testing.
+### Phase 3 — Publish and build an audience
+- Establish a realistic editorial schedule.
+- Publish a small group of strong, source-rich articles.
+- Improve search visibility and internal linking.
+- Launch a manageable social media presence.
+- Share useful cleanup information and educational resources.
+- Measure basic traffic and engagement without collecting unnecessary personal data.
 
-### Phase 2 — Publication and audience
-- Publish a consistent, manageable article schedule.
-- Add reviewed research records and downloadable datasets.
-- Introduce a simple newsletter with suitable adult-supported setup.
-- Build selected regional pages and partnerships.
-- Improve search visibility and measure useful engagement.
+### Phase 4 — Improve based on real evidence
+- Review which pages and topics attract and retain readers.
+- Improve content based on audience needs and source quality.
+- Expand regional coverage where reliable information exists.
+- Consider a newsletter if there is a sustainable cadence and a suitable consent/account arrangement.
+- Review whether advertising is appropriate and useful at the actual traffic level.
 
-### Phase 3 — Backend foundations
-Only after Phase 1 and 2 are stable:
-- Compare affordable managed backend options.
-- Define data model, roles, access controls and retention.
-- Prototype accounts and organization workflows without collecting real sensitive data.
-- Conduct privacy, security and safeguarding review before production use.
+### Phase 5 — Consider expansion only when justified
+- Reassess whether organization accounts, built-in registration, a backend, multilingual operations or other advanced features solve a demonstrated problem.
+- Estimate operating cost, maintenance, moderation, privacy and safeguarding needs before approving any new platform service.
+- Obtain appropriate adult and specialist review where required.
 
-### Phase 4 — Action network operations
-- Organization onboarding and verification.
-- Event submission and review.
-- External registration links first; built-in registration only when safe and justified.
-- Moderation, reporting, notifications and impact reporting.
+Phases are decision gates, not deadlines. The project should not advance simply to add more features.
 
-### Phase 5 — Sustainable business and expansion
-- Adult-led review of commercial arrangements.
-- Advertising, sponsorships, grants, donations and affiliate relationships.
-- Paid services only after clear value and cost analysis.
-- API and advanced analytics only when there is demand and capacity.
-- Regional and language expansion at a sustainable pace.
+## 12. Current implementation status
 
-Phases are gates, not deadlines. Move forward only when the previous phase is working reliably.
+The existing GitHub Pages website remains a static front-end foundation. The homepage, read-only cleanup map and event list, education pages, curated news briefs, six public organization preview profiles, four source-linked environmental indicators, 21-item source register, campaign framework, research framework and standards page exist in the repository.
 
-## 14. Current implementation status
+The cleanup map contains 39 upcoming event records: 27 have been verified against organizer listings, while 12 remain published with explicit warnings for missing or incomplete details. The map uses solid teardrop SVG pins on both the homepage and Take Action page.
 
-The GitHub Pages release is a static front-end foundation. The homepage, read-only cleanup map and event list, education pages, curated news briefs, six public organization preview profiles, four source-linked environmental indicators, 21-item source register, campaign framework, research framework and standards page exist in the repository. The cleanup map contains 39 upcoming event records: 27 have been verified against organizer listings, while 12 remain published with explicit warnings for missing or incomplete details. The map uses solid teardrop SVG pins on both the homepage and Take Action page.
+All 11 public pages have been rendered on desktop and iPhone. The homepage, cleanup page and climate page have also passed iPad-width checks. Automated checks found no broken images, horizontal overflow, clipped or overlapping text, or undersized tap targets. Text-contrast findings were corrected in CSS; the final source-page disclaimer override was published after the last screenshot scan and still needs visual confirmation. Local links and same-page fragment targets were statically checked, and the shared JavaScript passed Node syntax validation.
 
-All 11 public pages have been rendered on desktop and iPhone. The homepage, cleanup page and climate page have also passed iPad-width checks. Automated checks found no broken images, horizontal overflow, clipped or overlapping text, or undersized tap targets. Text-contrast findings were corrected in CSS; the final source-page disclaimer override was published after the last screenshot scan and still needs visual confirmation. Local links and same-page fragment targets were statically checked, and the shared JavaScript passed Node syntax validation. These checks do not replace manual keyboard and screen-reader testing, interactive map testing, tablet review of the remaining pages or final verification of the 12 flagged event records.
+Still outstanding:
+- Visual confirmation of the final source-page disclaimer contrast override.
+- Manual keyboard-only and screen-reader testing.
+- Manual testing of live map interaction, filters, popup links and fallback state.
+- Tablet review of the remaining pages.
+- Further review of event records with outstanding details and external links that block automated checks.
+- A final publication-readiness review of legal/privacy disclosures and advertising requirements before activating ads.
 
-The following are not currently operational merely because they appear in the architecture:
-- Account creation and login.
-- Organization registration or verification.
-- Contributor submissions and editorial CMS.
-- Event submissions, built-in registration or participant management.
-- Campaign enrollment and live progress dashboards.
-- Newsletter subscriptions.
-- Research database and public API.
-- Donations, payments, sponsorship sales or paid services.
-- Automated legal compliance, moderation or privacy workflows.
+No advertising network has been approved or activated by this architecture update. No Supabase backend, authentication, registration system, newsletter or payment system has been implemented.
 
-The public website and project documentation must keep these distinctions explicit.
+## 13. Decision history and superseded plans
 
-## 15. Decision history
+The new lean launch direction is the controlling decision for current planning.
 
-Questionnaire 05 — Website Experience, Accessibility & International Reach:
-- Visually rich, interactive experience.
-- Location-aware homepage content and optional personalization.
-- WCAG 2.2 AAA wherever practical.
-- Keyboard, screen-reader, resizing, contrast, reduced-motion, caption, transcript and ongoing testing features.
-- Mobile-first website; possible app later.
-- Browser language suggestions plus manual selector.
-- Regional pages and locally relevant information.
-- Integrated navigation, search, filters and related content.
-- No dedicated slow-connection measures initially.
-- Changes when necessary.
+It supersedes earlier proposals to immediately build:
+- A formal international organization structure.
+- Advisory boards, ambassador programs or multi-level organizational roles.
+- Organization account applications and dashboards.
+- Contributor account systems and complex approval workflows.
+- Built-in volunteer registration, cancellation, waiting lists and participant analytics.
+- A Supabase-backed platform as an early development priority.
+- Multiple simultaneous revenue systems or complex paid services at launch.
 
-Questionnaire 06 — Platform Operations & Quality Assurance:
-- Scheduled maintenance.
-- Best-effort availability, no formal uptime target.
-- Automated error monitoring.
-- Test changes before publishing.
-- Incident severity levels and response procedures.
-- One general contact email.
-- Automatic regular backups.
-- One administrator initially.
-- Choose third-party services when needed.
-- Evaluate performance, reliability, accessibility and user feedback.
+Earlier questionnaire decisions remain historical planning input only where they do not conflict with this lean direction. In particular, previous ambitions for diversified revenue, international reach and advanced platform features are long-term possibilities, not launch requirements.
 
-Questionnaire 07 — Legal Framework, Privacy & User Protection:
-- International privacy framework adapted to applicable regional laws.
-- Strict data minimization and purpose-specific collection.
-- Privacy dashboard with access, correction, download and deletion options as a future capability.
-- Age eligibility based on applicable country laws.
-- Strong participant protections, especially for minors and sensitive location data.
-- Complete media-consent process for future uploads.
-- Privacy-first cookies and limited tracking.
-- Separate legal policies with version histories.
-- Structured privacy/safety reporting and escalation.
-- Documented compliance program with regional assessments.
-
-Questionnaire 08 — Funding, Revenue & Financial Sustainability:
-- Diversified revenue sources.
-- Carefully selected advertising in designated areas.
-- Formal sponsorship tiers and editorial independence.
-- Reviewed affiliate partnerships.
-- One-time and recurring voluntary donations.
-- International grants and institutional funding.
-- Free basic organization access and optional paid advanced services.
-- Free basic API tier and paid advanced tiers as a later service.
-- Documented revenue allocation.
-- Occasional public financial updates initially.
-
-Questionnaire 09 — Marketing, Growth & International Audience Development is awaiting the user's answers. Its answers must be checked against the feasibility standard before being adopted as launch commitments.
+The current decision is to prioritize a credible public website, responsible advertising readiness and audience growth, with the founder, AI assistance and one trusted adult for legal and administrative support.

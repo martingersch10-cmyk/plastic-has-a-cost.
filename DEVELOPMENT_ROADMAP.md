@@ -2,17 +2,33 @@
 
 Updated: 22 December 2026
 
-This roadmap focuses on what can realistically be built with AI assistance, the user's own work and parent/guardian support where needed. It avoids assuming access to professional developers, lawyers, consultants or significant funding.
+## Strategic direction
+
+Build a lean, professional environmental website that is ready to publish, can responsibly display advertising once approved, and can begin attracting an audience.
+
+The initial working model is:
+- **Founder:** the user leads the project, sets priorities and makes decisions.
+- **AI assistance:** supports research, content, coding, testing, documentation, planning and marketing preparation.
+- **One trusted adult:** helps with legal, business, financial and administrative matters that require adult involvement.
+
+This is not a plan to establish a large organization at launch. Do not add staff structures, advisory boards, ambassador programs, organization hierarchies or complex platform systems unless a real need emerges.
+
+The order of priority is:
+1. Finish the existing website.
+2. Prepare it for responsible advertising.
+3. Publish and build an audience.
+4. Improve using real visitor and content data.
+5. Consider advanced features only when justified.
 
 ## Status key
 
 - [ ] Not started.
 - [~] In progress / needs review.
 - [x] Completed and checked.
-- **AI + user:** can be built and maintained with AI assistance.
-- **AI + parent:** requires adult involvement for account ownership, permissions or business decisions.
-- **Later:** defer until the site, audience, skills or infrastructure justify it.
-- **External review:** do not launch the sensitive feature without appropriate qualified review.
+- **AI + user:** can be built and maintained with AI assistance and the user's own work.
+- **AI + adult:** requires trusted adult involvement for account ownership, permissions, contracts or business decisions.
+- **Later:** defer until audience, skills, budget or infrastructure justify it.
+- **External review:** obtain appropriate qualified review before launch where applicable.
 
 ## Progress log — 22 December 2026
 
@@ -20,7 +36,7 @@ This roadmap focuses on what can realistically be built with AI assistance, the 
 - [x] Replaced circular cleanup markers with solid teardrop SVG pins on both maps, retaining the red/yellow/green date tiers and existing event interactions. — AI + user
 - [x] Rechecked the Coney Island Community Beach Cleanup against the official OnePA listing. The page confirms 24 January 2027, 8:00–11:00 a.m. SGT and a registration closing date of 24 January; it does not publish a precise beach meeting point. The event remains marked as an approximate island locator, not a verified exact meetup. — AI + user
 - [x] Rendered all 11 public pages on desktop (1280px) and iPhone (393px). All returned HTTP 200 with no broken images, horizontal overflow, clipped/overlapping text or undersized tap targets. The homepage, cleanup page and climate page also passed iPad-width checks. — AI + user
-- [~] Contrast issues identified in the automated checks were corrected. The final source-page disclaimer color override was published after the last screenshot scan and needs one final visual confirmation. — AI + user
+- [~] Contrast issues identified in automated checks were corrected. The final source-page disclaimer color override was published after the last screenshot scan and needs one final visual confirmation. — AI + user
 - [x] Added semantic page-level H1 headings to the five legacy educational pages while preserving their visual scale. — AI + user
 - [x] Improved mobile navigation keyboard behavior: Escape closes the menu/search panel, and selecting a navigation link closes the menu. — AI + user
 - [x] Preserved visible keyboard focus and reduced-motion CSS support. — AI + user
@@ -36,93 +52,126 @@ This roadmap focuses on what can realistically be built with AI assistance, the 
 - [x] Added direct UNEP and WHO references for microplastic pathways and the current human-health evidence gap; revised the related educational copy to avoid overstating what is known. — AI + user
 - [x] Added three dated curated environmental news briefs with original publisher links. — AI + user
 - [x] Added six researched organization preview profiles with an explicit no-endorsement/no-verification notice. — AI + user
+- [x] Updated the master architecture and roadmap to make the lean founder + AI + trusted-adult model, publication readiness, advertising preparation and audience growth the controlling strategy. — AI + user
 
-### Still outstanding
-- [x] Render and inspect desktop and iPhone screenshots for all 11 public pages. The open-menu keyboard/focus sequence still needs a manual test. — AI + user
-- [ ] Manually test keyboard-only navigation and a screen reader. — AI + user
-- [ ] Manually verify the event details and dates on organizer pages that block automated requests or show provisional information. — AI + user
-- [ ] Check external links that reject automated requests; an HTTP 403 does not prove a link is broken. — AI + user
-- [ ] Manually test live map interaction, filters, popup links and the map fallback state in a real browser. — AI + user
+## Phase 1 — Finish the public website
 
-The live-site HTTP checks and static source checks do not replace visual, usability, screen-reader or full accessibility testing. No WCAG conformance claim is made.
+### Visual, technical and accessibility checks
+- [x] Render and inspect desktop and iPhone screenshots for all 11 public pages.
+- [ ] Visually confirm the final source-page disclaimer contrast override.
+- [ ] Manually test keyboard-only navigation, visible focus and the mobile menu open/close sequence.
+- [ ] Manually test with a screen reader.
+- [ ] Check browser zoom and text resizing.
+- [ ] Test live map interaction, filters, popup links and map fallback in a real browser.
+- [ ] Review tablet layouts for the remaining pages.
+- [ ] Check external links that reject automated requests; an HTTP 403 does not prove a link is broken.
+- [ ] Review page titles, descriptions, metadata, navigation consistency and search behavior.
+- [ ] Check mobile performance and remove unnecessary scripts or oversized assets.
 
-## Phase 1 — Public website foundation
+### Content and credibility
+- [ ] Review factual claims on the education pages against their cited sources.
+- [ ] Check that statistics include context, units, dates, geographic scope and source.
+- [ ] Recheck the 39 current cleanup records; resolve or clearly retain warnings for the 12 records with outstanding details.
+- [ ] Remove or label expired, uncertain, recurring or unconfirmed listings.
+- [ ] Ensure organization and campaign pages do not imply live verification, enrollment or measured impact.
+- [ ] Ensure news and research pages do not display invented placeholder articles or data.
+- [ ] Ensure planned capabilities are clearly distinguished from operational features.
+- [ ] Prepare a small first group of thoroughly researched articles rather than publishing at high volume.
+- [ ] Review contact, standards, privacy and editorial information so it accurately describes current practices.
 
-### Site quality and reliability
-- [~] Static local-link and fragment audit found no missing internal targets; finish manual review of external links that block automated checks. — AI + user
-- [~] Desktop and iPhone checks passed across all 11 pages. iPad checks passed on the homepage, cleanup page and climate page; the remaining pages still need tablet review. — AI + user
-- [ ] Check keyboard navigation, visible focus, heading order, landmarks and form labels. — AI + user
-- [ ] Test with a screen reader and browser zoom; record known issues. — AI + user
-- [ ] Improve map semantics and ensure the event list is a usable alternative to the map. — AI + user
-- [ ] Check reduced-motion behavior and text/contrast readability. — AI + user
-- [~] Live page checks and Node syntax check passed without reported JavaScript errors; manually test the map fallback state. — AI + user
-- [ ] Review page titles, descriptions, navigation consistency and search behavior. — AI + user
+## Phase 2 — Advertising readiness
 
-### Content quality
-- [ ] Review every factual claim on the education pages against the cited source. — AI + user
-- [ ] Check that every statistic includes context, unit, date and source. — AI + user
-- [~] Maintain and recheck the 39 current cleanup records for date changes, organizer links, location accuracy and clear event status; 12 records remain flagged for outstanding details. — AI + user
-- [ ] Remove or label expired, uncertain, recurring or unconfirmed listings. — AI + user
-- [ ] Ensure organization and campaign pages do not imply live verification, enrollment or measured impact. — AI + user
-- [ ] Ensure news and research pages do not display invented placeholder articles or data. — AI + user
-- [ ] Make all planned capabilities clearly distinguishable from operational features. — AI + user
+### Research and adult-supported setup
+- [ ] Research suitable advertising providers and check their current publisher eligibility, content rules, traffic requirements, age requirements and payment terms. — AI + user
+- [ ] Review which provider/account arrangements are appropriate for a minor and involve the trusted adult where required. — AI + adult
+- [ ] Decide whether the website is ready to apply; do not assume approval or guaranteed revenue. — AI + adult
+- [ ] Review applicable privacy, cookies, tracking, advertising disclosure and consent requirements for the intended audience and regions. — AI + adult / External review
+- [ ] Review the website's privacy notice and advertising disclosures before any ad scripts are enabled. — AI + adult / External review
 
-### Publication and research
-- [ ] Create a manageable first editorial calendar. — AI + user
-- [ ] Prepare a small set of thoroughly researched original articles. — AI + user
-- [ ] Build a consistent source-record format for statistics and research. — AI + user
-- [ ] Prepare a small initial downloadable dataset only where redistribution terms permit. — AI + user
-- [ ] Create an editorial checklist for citations, dates, methods, corrections and conflicts of interest. — AI + user
+### Website placement preparation
+- [ ] Design a small number of clearly labelled advertising placements that fit the current layout. — AI + user
+- [ ] Keep ads distinct from editorial content and prevent ads from obscuring navigation or content. — AI + user
+- [ ] Define basic standards for inappropriate, misleading or environmentally inconsistent ads. — AI + user
+- [ ] Test placements at desktop and mobile widths before activation. — AI + user
+- [ ] Add provider code only after account approval and privacy/consent readiness. — AI + adult
+- [ ] Test page speed, accessibility and ad behavior after activation. — AI + user
 
-## Phase 2 — Audience and partnerships
+No ad network is currently approved or active as a result of this roadmap update.
 
-- [ ] Establish a sustainable publishing schedule. — AI + user
-- [ ] Research selected environmental organizations and regional partners. — AI + user
-- [ ] Add regional pages only where credible local sources and useful content exist. — AI + user
-- [ ] Prepare reviewed translations after English content is stable. — AI + user
-- [ ] Compare simple newsletter providers and their privacy/age/account requirements. — AI + parent
-- [ ] Launch a newsletter only after a suitable adult-supported account and consent process are in place. — AI + parent
-- [ ] Track useful, privacy-conscious audience measures. — AI + user
+## Phase 3 — Publish and build an audience
 
-## Phase 3 — Backend prototype (not a public launch)
+### Search and content discovery
+- [ ] Improve titles, descriptions, headings, internal links and descriptive URLs where appropriate. — AI + user
+- [ ] Make key educational and research pages easy to discover from the homepage.
+- [ ] Publish useful evergreen explainers supported by primary sources.
+- [ ] Use a realistic editorial calendar that can be maintained consistently.
+- [ ] Make cleanup-event information and articles easy to share.
 
-- [ ] Define minimum requirements for accounts, organizations and events. — AI + user
-- [ ] Compare low-cost managed backend options, including ongoing cost and maintenance. — AI + user
-- [ ] Create a non-production prototype with test data only. — Later
-- [ ] Define roles, access controls, data retention and deletion behavior. — Later
-- [ ] Conduct security, privacy and safeguarding review before real users or personal data are involved. — External review
-- [ ] Obtain appropriate adult approval for any service accounts or contracts. — AI + parent
+### Social presence
+- [ ] Choose a small number of social platforms that can be maintained reliably. — AI + user
+- [ ] Prepare a consistent visual and editorial style for posts.
+- [ ] Repurpose article research into short educational posts and explainers.
+- [ ] Link social posts back to useful website content.
+- [ ] Do not buy followers or fabricate engagement.
 
-## Phase 4 — Action network operations
+### Analytics
+- [ ] Choose a simple, privacy-conscious analytics approach after reviewing its data collection and consent implications. — AI + adult
+- [ ] Track useful measures such as page visits, popular pages, referral sources and search performance.
+- [ ] Review audience data periodically and use it to improve content.
+- [ ] Avoid building complex dashboards before traffic makes them useful.
 
-- [ ] Organization applications and verification. — Later
-- [ ] Event submission and approval workflow. — Later
-- [ ] Organizer dashboard and event updates. — Later
-- [ ] Built-in event registration and participant management. — Later / External review
-- [ ] Moderation, reporting and appeals. — Later / External review
-- [ ] User profiles, discussions and volunteer histories. — Later / External review
-- [ ] Impact reporting with methodology and review status. — Later
+### Newsletter — optional later
+- [ ] Reassess a newsletter after a consistent publishing cadence is established.
+- [ ] Compare simple providers, privacy terms, age/account requirements and cost. — AI + user
+- [ ] Set up an account and consent/unsubscribe process with adult support where required. — AI + adult
+- [ ] Launch only when there is enough useful content to send regularly.
 
-## Phase 5 — Sustainable business
+## Phase 4 — Improve using real evidence
 
-- [ ] Prepare a realistic operating budget and cost forecast. — AI + user
-- [ ] Research grants and eligibility without submitting applications prematurely. — AI + user
-- [ ] Research advertising, sponsorship and affiliate suitability. — AI + user
-- [ ] Review business structure, contracts, taxes, platform terms and payment eligibility with a parent/guardian. — AI + parent
-- [ ] Activate any revenue stream only after required adult ownership and compliance checks. — AI + parent / External review
-- [ ] Consider paid organization services and API tiers only after demand and costs are demonstrated. — Later
+- [ ] Review which topics and pages attract and retain readers.
+- [ ] Improve underperforming pages based on actual user needs, not vanity metrics.
+- [ ] Expand regional coverage where credible local information exists.
+- [ ] Consider translations only when important content can be reviewed properly.
+- [ ] Review ad quality, user experience and revenue only after advertising is approved and active.
+- [ ] Consider direct sponsorships or affiliate relationships only with transparent disclosures and adult-supported review. — AI + adult
+- [ ] Keep editorial independence and source quality central.
+
+## Phase 5 — Consider expansion only when justified
+
+These are not launch requirements. Reconsider them only when there is a demonstrated audience need and enough capacity to operate them safely.
+
+- [ ] Organization accounts, applications and dashboards. — Later
+- [ ] Supabase or another production backend. — Later
+- [ ] Contributor accounts and a full editorial CMS. — Later
+- [ ] Built-in volunteer registration, cancellation, waiting lists and participant management. — Later / External review
+- [ ] Public discussions, direct messaging or user uploads. — Later / External review
+- [ ] Advanced analytics, automated data pipelines and public API services. — Later
+- [ ] Native mobile application. — Later
+- [ ] Formal international organization structures or ambassador programs. — Later
+
+Before any of these are approved, assess ongoing cost, maintenance, privacy, security, moderation and safeguarding. Do not collect real personal or participant data in a prototype.
+
+## Legal and operational guardrails
+
+- AI-generated legal policies are drafts, not legal advice or proof of compliance.
+- The trusted adult helps with matters requiring adult ownership, consent, contracts, payments or administrative authority.
+- Obtain qualified legal, privacy, tax or security review when appropriate.
+- Do not activate advertising or payment systems before their eligibility and privacy requirements are checked.
+- Do not collect passwords, private participant details or children's personal information in the static website.
+- Do not claim formal legal compliance, independent verification, accessibility certification or audited environmental impact without evidence.
 
 ## Current exclusions
 
-Do not implement in the static GitHub Pages release:
-- Password collection or login.
-- Private profiles or participant lists.
-- Built-in event registration.
+Do not implement in the current static GitHub Pages release:
+- Login, password collection or private user profiles.
+- Organization dashboards or verification workflows.
+- Built-in volunteer registration or participant lists.
 - User uploads of identifiable people.
 - Private messaging or public discussion boards.
 - Payment, donation or subscription checkout.
 - Paid API keys or private data access.
-- Claims that legal compliance, verification, accessibility certification or impact audits have been achieved.
+- Complex analytics dashboards.
+- Features that imply legal compliance or independent verification has been achieved.
 
 ## Working method
 
@@ -130,4 +179,6 @@ Do not implement in the static GitHub Pages release:
 2. Make small, focused changes rather than replacing the site wholesale.
 3. Test syntax, links and page behavior where possible.
 4. Keep a clear record of what was changed and what remains untested.
-5. Do not claim a feature is complete until it has been checked in the live site.
+5. Do not claim a feature is complete until it has been checked on the live site.
+6. Ask before major changes to the site's design, mission or technical direction; proceed with routine maintenance and QA.
+7. Keep the project lean: do not add a feature merely because it is technically possible.
