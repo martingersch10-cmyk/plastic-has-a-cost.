@@ -1,6 +1,6 @@
 # Plastic Has a Cost — Master Platform Architecture
 
-Updated: 20 December 2026
+Updated: 22 December 2026
 
 ## 1. Product direction
 
@@ -257,7 +257,9 @@ Phases are gates, not deadlines. Move forward only when the previous phase is wo
 
 ## 14. Current implementation status
 
-The GitHub Pages release is a static front-end foundation. The homepage, read-only cleanup map and event list, education pages, curated news briefs, six public organization preview profiles, four source-linked environmental indicators, campaign framework, research framework and standards page exist in the repository. In the December 2026 implementation pass, expired cleanup records were retired, older page headings and mobile keyboard navigation were improved, and internal links and JavaScript syntax were statically checked. Desktop/mobile visual review, manual screen-reader testing and complete event verification remain outstanding.
+The GitHub Pages release is a static front-end foundation. The homepage, read-only cleanup map and event list, education pages, curated news briefs, six public organization preview profiles, four source-linked environmental indicators, 21-item source register, campaign framework, research framework and standards page exist in the repository. The cleanup map contains 39 upcoming event records: 27 have been verified against organizer listings, while 12 remain published with explicit warnings for missing or incomplete details. The map uses solid teardrop SVG pins on both the homepage and Take Action page.
+
+All 11 public pages have been rendered on desktop and iPhone. Automated checks found no broken images, horizontal overflow, clipped or overlapping text, undersized tap targets or remaining contrast warnings after the targeted fixes. Local links and same-page fragment targets were statically checked, and the shared JavaScript passed Node syntax validation. These checks do not replace manual keyboard and screen-reader testing, interactive map testing, tablet review or final verification of the 12 flagged event records.
 
 The following are not currently operational merely because they appear in the architecture:
 - Account creation and login.
