@@ -63,6 +63,6 @@
 .site-header{position:sticky;top:0;z-index:1000;isolation:isolate}
 #cleanup-map-view{position:relative;z-index:0;isolation:isolate}
 
-/* Keep the logo letter centered; the decorative dot must not affect its alignment. */
-.brand-mark{position:relative}
-.brand-mark span{position:absolute;right:5px;bottom:3px;line-height:1;font-size:.7em}
+/* Center the P independently; place the teal dot just below the circular mark. */
+.brand-mark{position:relative;display:grid;place-items:center;line-height:1}
+.brand-mark span{position:absolute;left:50%;right:auto;bottom:-9px;transform:translateX(-50%);line-height:1;font-size:.7em}

@@ -75,3 +75,7 @@
 /* Prevent Leaflet map panes from painting over the sticky site header. */
 .site-header{position:sticky;top:0;z-index:1000!important;isolation:isolate}
 .global-map-layout,#global-map{position:relative;z-index:0;isolation:isolate}
+
+/* Shared header logo: centered P with the decorative dot below the circle. */
+.site-header .brand-mark{position:relative;display:grid;place-items:center;line-height:1}
+.site-header .brand-mark span{position:absolute;left:50%;right:auto;bottom:-9px;transform:translateX(-50%);line-height:1;font-size:.7em}
