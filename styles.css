@@ -55,3 +55,5 @@
 .cleanup-note{color:#526873}
 .banner-kicker{color:#17665f}
 .banner-right p{color:#405c60}
+/* Accessibility: keep source-page disclaimer text readable on light backgrounds. */
+.disclaimer{color:#526873}
