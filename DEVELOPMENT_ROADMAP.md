@@ -17,8 +17,9 @@ The order of priority is:
 1. Finish the existing website.
 2. Prepare it for responsible advertising.
 3. Publish and build an audience.
-4. Improve using real visitor and content data.
-5. Consider advanced features only when justified.
+4. Build an audience through sustainable publishing, outreach and social channels.
+5. Once an audience is established, investigate suitable monetization and funding options.
+6. Improve using real visitor and content data; consider advanced features only when justified.
 
 ## Status key
 
@@ -29,6 +30,32 @@ The order of priority is:
 - **AI + adult:** requires trusted adult involvement for account ownership, permissions, contracts or business decisions.
 - **Later:** defer until audience, skills, budget or infrastructure justify it.
 - **External review:** obtain appropriate qualified review before launch where applicable.
+
+## Decision update — Questionnaire 09 (22 December 2026)
+
+These are the user's controlling decisions for the next planning stage. They supersede conflicting provisional suggestions elsewhere in this roadmap. They do not authorize unrelated redesigns or backend work.
+
+### Cleanup map and event operations
+- Keep the smaller teardrop pins (24 × 33 px); do not change their colors, coordinates or map-drag behavior as part of this decision update.
+- When a marker is selected, the intended future interaction is a popup plus a clearly highlighted matching event in the list. This is a planned improvement, not yet implemented.
+- Keep the current event cards/list for now; defer any redesign until a later review.
+- Review each of the 12 events with outstanding details individually before deciding whether to retain, amend or remove it. Do not treat the group as automatically verified or automatically remove all 12.
+- Review the event database weekly. Check organizer pages and dates; record the review date and the evidence/uncertainty for each event.
+- Expired events should disappear from the public map/list and be retained in a private internal archive. Because the GitHub Pages repository is public, do not store a supposedly private archive in that repository; use a separate private working record until a suitable controlled archive exists.
+
+### Editorial content and launch
+- Prioritize the first major article collection on plastic pollution and marine wildlife.
+- Publish only when each article meets the project's research and quality standards; no fixed publishing quota.
+- Use scientific accuracy with accessible explanations, clearly explaining evidence, uncertainty and source limitations.
+- Aim for public launch after the first major content collection is ready.
+- Friends and family are the selected initial website testers. Record their usability and content feedback and resolve significant issues before public launch.
+- Initially accept public feedback and correction requests through a contact email only. Do not build a public feedback portal or account system now.
+
+### Outreach, social media and funding
+- Plan a presence on multiple social media platforms from the beginning, but select and operate only channels that can be maintained safely and consistently. No specific platforms have been selected in this questionnaire.
+- Initial outreach should combine individual supporters, schools and environmental organizations. Keep outreach manageable and avoid implying formal partnerships without agreement.
+- Wait until the website has an established audience before investigating advertising providers. Do not add ad scripts, tracking or placements merely because this decision has been recorded; the existing adult-support, eligibility and privacy checks remain mandatory.
+- Pursue a gradual, diversified funding approach rather than relying on one source. Assess possible donations, grants, sponsorships/partnerships and carefully disclosed affiliate arrangements individually, only when practical and when adult/legal/account requirements can be met. No payment or fundraising system is approved for the current static launch.
 
 ## Progress log — 22 December 2026
 
@@ -76,9 +103,13 @@ The order of priority is:
 - [ ] Check mobile performance and remove unnecessary scripts or oversized assets.
 
 ### Content and credibility
+- [ ] Build the first major article collection around plastic pollution and marine wildlife.
+- [ ] Apply the combined editorial standard: scientifically accurate, source-led and accessible to non-specialist readers.
+- [ ] Publish only when each article meets the quality standard; do not use a fixed quota as a reason to publish unfinished work.
 - [ ] Review factual claims on the education pages against their cited sources.
 - [ ] Check that statistics include context, units, dates, geographic scope and source.
-- [ ] Recheck the 38 current cleanup records; resolve or clearly retain warnings for the 12 records with outstanding details.
+- [ ] Review the 12 cleanup records with outstanding details individually; record the evidence and decision for each.
+- [ ] Establish and follow a weekly review of the full cleanup event database.
 - [ ] Remove or label expired, uncertain, recurring or unconfirmed listings.
 - [ ] Ensure organization and campaign pages do not imply live verification, enrollment or measured impact.
 - [ ] Ensure news and research pages do not display invented placeholder articles or data.
@@ -86,16 +117,18 @@ The order of priority is:
 - [ ] Prepare a small first group of thoroughly researched articles rather than publishing at high volume.
 - [ ] Review contact, standards, privacy and editorial information so it accurately describes current practices.
 
-## Phase 2 — Advertising readiness
+## Phase 2 — Monetization research (after an established audience)
 
 ### Research and adult-supported setup
-- [ ] Research suitable advertising providers and check their current publisher eligibility, content rules, traffic requirements, age requirements and payment terms. — AI + user
+- [ ] Begin advertising-provider research only after the website has an established audience; this is deliberately deferred. — AI + user
+- [ ] When that audience threshold is reached, compare suitable advertising providers and check current publisher eligibility, content rules, traffic requirements, age requirements and payment terms. — AI + user
 - [ ] Review which provider/account arrangements are appropriate for a minor and involve the trusted adult where required. — AI + adult
 - [ ] Decide whether the website is ready to apply; do not assume approval or guaranteed revenue. — AI + adult
 - [ ] Review applicable privacy, cookies, tracking, advertising disclosure and consent requirements for the intended audience and regions. — AI + adult / External review
 - [ ] Review the website's privacy notice and advertising disclosures before any ad scripts are enabled. — AI + adult / External review
 
 ### Website placement preparation
+- [ ] Defer ad placement design and implementation until provider research, adult-supported eligibility review and privacy review show that proceeding is appropriate. — AI + user / AI + adult
 - [ ] Design a small number of clearly labelled advertising placements that fit the current layout. — AI + user
 - [ ] Keep ads distinct from editorial content and prevent ads from obscuring navigation or content. — AI + user
 - [ ] Define basic standards for inappropriate, misleading or environmentally inconsistent ads. — AI + user
@@ -103,9 +136,15 @@ The order of priority is:
 - [ ] Add provider code only after account approval and privacy/consent readiness. — AI + adult
 - [ ] Test page speed, accessibility and ad behavior after activation. — AI + user
 
-No ad network is currently approved or active as a result of this roadmap update.
+No ad network is currently approved or active. Provider investigation is deferred until the website has an established audience; no advertising scripts, tracking or placements should be activated before adult-supported eligibility and privacy reviews.
 
-## Phase 3 — Publish and build an audience
+## Phase 3 — Publish, test and build an audience
+
+### Pre-launch testing and launch gate
+- [ ] Once the first major content collection is ready, conduct a small test with friends and family.
+- [ ] Use feedback to resolve material usability, content accuracy and navigation issues before public launch.
+- [ ] Provide a contact email as the initial route for feedback and correction requests; do not build a public submission system yet.
+- [ ] Public launch follows the readiness of the first major content collection and the completion of the selected pre-launch checks.
 
 ### Search and content discovery
 - [ ] Improve titles, descriptions, headings, internal links and descriptive URLs where appropriate. — AI + user
@@ -115,7 +154,7 @@ No ad network is currently approved or active as a result of this roadmap update
 - [ ] Make cleanup-event information and articles easy to share.
 
 ### Social presence
-- [ ] Choose a small number of social platforms that can be maintained reliably. — AI + user
+- [ ] Prepare a multi-platform presence from the beginning, choosing channels that can be maintained reliably and safely. The exact platforms remain to be selected. — AI + user
 - [ ] Prepare a consistent visual and editorial style for posts.
 - [ ] Repurpose article research into short educational posts and explainers.
 - [ ] Link social posts back to useful website content.
@@ -126,6 +165,15 @@ No ad network is currently approved or active as a result of this roadmap update
 - [ ] Track useful measures such as page visits, popular pages, referral sources and search performance.
 - [ ] Review audience data periodically and use it to improve content.
 - [ ] Avoid building complex dashboards before traffic makes them useful.
+
+### Outreach
+- [ ] Begin with a manageable combination of individual supporters, schools and environmental organizations.
+- [ ] Do not imply formal partnerships, endorsements or organizational approval without explicit agreement.
+
+### Funding — gradual assessment
+- [ ] Assess a mix of potential funding routes gradually, such as donations, grants, sponsorships/partnerships and disclosed affiliate relationships.
+- [ ] Evaluate each route for feasibility, transparency, age/account requirements, costs and adult-supported legal/financial administration before pursuing it.
+- [ ] Do not add checkout, donation or payment processing to the current static website.
 
 ### Newsletter — optional later
 - [ ] Reassess a newsletter after a consistent publishing cadence is established.
@@ -168,6 +216,11 @@ Before any of these are approved, assess ongoing cost, maintenance, privacy, sec
 - Do not claim formal legal compliance, independent verification, accessibility certification or audited environmental impact without evidence.
 
 ## Current exclusions
+
+- No public event-card redesign in this decision cycle; keep the current list until a later design review.
+- No public feedback portal; use a contact email initially.
+- No advertising-provider research until an established audience exists.
+- No public archive of expired events; retain archive records privately outside the public GitHub repository.
 
 Do not implement in the current static GitHub Pages release:
 - Login, password collection or private user profiles.

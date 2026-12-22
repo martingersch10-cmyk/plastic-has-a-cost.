@@ -20,6 +20,31 @@ This is a practical support model, not a claim that AI is a legal representative
 
 No staff structure, advisory board, ambassador hierarchy, international chapter structure or formal governance body is required for the initial launch.
 
+## 1A. Controlling decisions — Questionnaire 09 (22 December 2026)
+
+The following decisions govern the next planning stage and supersede conflicting provisional options. They do not authorize unrelated design or architecture changes.
+
+### Cleanup map and event data
+- Retain the smaller 24 × 33 px teardrop pins, including their existing colors, coordinates and map-drag behavior.
+- The planned marker-selection behavior is a popup combined with a highlighted matching event in the list. This is not yet implemented.
+- Keep the current event cards/list; defer redesign to a later stage.
+- Review the 12 events with outstanding details one by one before deciding whether to retain, amend or remove each record.
+- Review the full cleanup event database weekly, recording review dates and evidence/uncertainty.
+- Expired events should be removed from the public map/list and retained in a private internal archive. The public GitHub repository must not contain an archive described as private; use a separate private working record until an appropriate archive process exists.
+
+### Content and publication
+- The first major article collection should prioritize plastic pollution and marine wildlife.
+- Publish only when individual articles meet the research and quality standards; do not impose a fixed publishing quota.
+- Editorial voice combines scientific accuracy with accessible explanations, including clear treatment of uncertainty and limitations.
+- The public launch target is after the first major content collection is ready. Friends and family are the selected initial testers.
+- Initially receive feedback and correction requests through a contact email; do not build a public feedback portal or user-account feature.
+
+### Outreach, social presence and funding
+- Plan a presence across multiple social media platforms from the beginning, but choose channels that can be maintained consistently and safely. The exact platforms remain undecided.
+- Initial outreach combines individual supporters, schools and environmental organizations. Do not imply formal partnerships or endorsements without agreement.
+- Advertising-provider research begins only after the website has an established audience. Existing adult-support, eligibility, privacy and consent requirements remain mandatory; this decision does not approve ad scripts, tracking or placements.
+- Use a gradual, diversified funding approach. Assess donations, grants, sponsorships/partnerships and disclosed affiliate arrangements individually as practical, with adult-supported review of account, legal, financial and disclosure requirements. No payment or fundraising system is approved for the static launch.
+
 ## 2. Mission, audience and editorial scope
 
 Plastic Has a Cost is an independent environmental information and action website. Its central subject is plastic pollution, with connected coverage of ocean conservation, wildlife and biodiversity, climate change, waste management, sustainable living and practical environmental action.
@@ -33,7 +58,9 @@ Initial audience:
 The ambition is international reach, but the launch should focus on quality and useful content rather than trying to serve every country, language and audience segment equally from day one.
 
 Editorial principles:
-- Prefer fewer, thoroughly researched articles over high-volume publishing.
+- Prioritize the first major article collection on plastic pollution and marine wildlife.
+- Prefer fewer, thoroughly researched articles over high-volume publishing; publish only when each article meets the quality standard, without a fixed quota.
+- Use a combined editorial style: scientific accuracy with accessible explanations.
 - Link directly to original research, institutional reports and primary sources.
 - Explain uncertainty, methodology, dates and limitations.
 - Distinguish original editorial content from summaries of other publishers' work.
@@ -69,7 +96,7 @@ The public website should not imply that planned features are already operationa
 
 ## 5. Advertising and monetization at launch
 
-Advertising readiness is now an early priority, but ads must not be activated until the provider's eligibility rules, account ownership, privacy requirements and applicable legal obligations have been checked with adult support.
+Advertising is a later-stage consideration. Do not begin researching providers until the website has an established audience. Even then, ads must not be activated until provider eligibility, account ownership, privacy requirements and applicable legal obligations have been checked with adult support.
 
 ### Initial advertising model
 
@@ -81,8 +108,11 @@ Advertising readiness is now an early priority, but ads must not be activated un
 - Maintain a simple written advertising and sponsorship disclosure policy.
 - Clearly identify paid or sponsored content; never disguise it as independent editorial coverage.
 
-Potential first revenue channel:
-- Apply to a suitable advertising network once the website and publisher account meet its current eligibility requirements.
+Potential later revenue channels, assessed gradually and only when feasible:
+- Advertising, investigated only after an established audience and subject to provider eligibility and privacy review.
+- Donations, grants, sponsorships/partnerships and carefully disclosed affiliate relationships, each assessed individually with adult support where required.
+
+No single funding source is assumed, and no payment or fundraising system is part of the current static launch.
 
 Possible later revenue channels, only when the project is ready:
 - Direct sponsorships with transparent terms and editorial-independence safeguards.
@@ -109,10 +139,10 @@ Do not insert ad-network scripts or collect advertising identifiers before the r
 The immediate growth strategy should be sustainable and manageable:
 
 - Search engine optimization: descriptive page titles, useful headings, internal links, fast pages, accurate metadata and source-rich evergreen content.
-- Social media: begin with a small number of channels that can be maintained consistently. Reuse article research to create short educational posts and explainers.
+- Social media: plan a presence across multiple platforms from the beginning, selecting only channels that can be maintained consistently and safely. The exact platforms remain to be selected. Reuse article research to create short educational posts and explainers.
 - Editorial consistency: publish a realistic schedule, prioritizing accuracy over frequency.
 - Sharing: make articles and cleanup-event information easy to share.
-- Partnerships: develop informal content and awareness relationships where there is a clear mutual benefit, without creating a formal partner-management system.
+- Outreach: combine individual supporters, schools and environmental organizations. Develop relationships carefully; do not imply formal partnerships or endorsements without agreement.
 - Analytics: begin with simple, privacy-conscious measures such as page visits, popular content, referral sources and search performance.
 
 Do not build a complicated marketing dashboard before there is enough traffic to make it useful. Do not buy followers, fabricate engagement or use misleading environmental claims.
@@ -224,13 +254,19 @@ Prefer free or low-cost tools. AI can help research, draft, code, test and organ
 ## 11. Phased delivery roadmap
 
 ### Phase 1 — Make the existing website publication-ready
+- Prepare the first major collection of thoroughly researched articles, prioritizing plastic pollution and marine wildlife.
+- Use scientific accuracy with accessible explanations and publish only when each article meets the quality standard.
+- Review the 12 cleanup records with outstanding details individually; maintain a weekly event-database review.
+- Keep the smaller teardrop pins and current event cards/list. Plan marker selection to show a popup and highlight the matching event in the list; defer a card redesign.
+- Ensure expired events disappear from the public map/list and are retained in a separate private archive, not in the public repository.
 - Finish outstanding visual, content, link, accessibility and map checks.
 - Resolve or clearly label uncertain event records.
 - Ensure every public page accurately distinguishes live features from future plans.
 - Review sources, statistics, article quality and editorial consistency.
 - Confirm contact, standards and privacy information match actual practices.
 
-### Phase 2 — Prepare responsible advertising
+### Phase 2 — Prepare responsible advertising (after an established audience)
+- Do not research advertising providers until the website has an established audience.
 - Design a small number of labelled ad placements.
 - Research current advertising-network eligibility and requirements.
 - Review privacy, cookies, tracking and disclosure needs with adult support.
@@ -238,7 +274,10 @@ Prefer free or low-cost tools. AI can help research, draft, code, test and organ
 - Add ad code only after approval and privacy readiness.
 - Test mobile experience, page speed, accessibility and ad quality.
 
-### Phase 3 — Publish and build an audience
+### Phase 3 — Test, publish and build an audience
+- After the first major content collection is ready, test with friends and family and resolve significant issues before public launch.
+- Use a contact email as the initial route for feedback and correction requests; do not build a public feedback portal at launch.
+- Begin outreach with a combination of individual supporters, schools and environmental organizations.
 - Establish a realistic editorial schedule.
 - Publish a small group of strong, source-rich articles.
 - Improve search visibility and internal linking.
@@ -264,7 +303,7 @@ Phases are decision gates, not deadlines. The project should not advance simply 
 
 The existing GitHub Pages website remains a static front-end foundation. The homepage, read-only cleanup map and event list, education pages, curated news briefs, six public organization preview profiles, four source-linked environmental indicators, 21-item source register, campaign framework, research framework and standards page exist in the repository.
 
-The cleanup map contains 39 upcoming event records: 27 have been verified against organizer listings, while 12 remain published with explicit warnings for missing or incomplete details. The map uses solid teardrop SVG pins on both the homepage and Take Action page.
+The cleanup map event feed was last documented in the roadmap as 38 upcoming records: 26 verified and 12 carrying explicit warnings for missing or incomplete details. The map uses smaller solid teardrop SVG pins on both the homepage and Take Action page. The 12 outstanding records are to be reviewed individually and the full database reviewed weekly.
 
 All 11 public pages have been rendered on desktop and iPhone. The homepage, cleanup page and climate page have also passed iPad-width checks. Automated checks found no broken images, horizontal overflow, clipped or overlapping text, or undersized tap targets. Text-contrast findings were corrected in CSS; the final source-page disclaimer override was published after the last screenshot scan and still needs visual confirmation. Local links and same-page fragment targets were statically checked, and the shared JavaScript passed Node syntax validation.
 
@@ -280,7 +319,7 @@ No advertising network has been approved or activated by this architecture updat
 
 ## 13. Decision history and superseded plans
 
-The new lean launch direction is the controlling decision for current planning.
+The new lean launch direction, together with the Questionnaire 09 decisions recorded in Section 1A, is the controlling decision for current planning.
 
 It supersedes earlier proposals to immediately build:
 - A formal international organization structure.
@@ -293,4 +332,4 @@ It supersedes earlier proposals to immediately build:
 
 Earlier questionnaire decisions remain historical planning input only where they do not conflict with this lean direction. In particular, previous ambitions for diversified revenue, international reach and advanced platform features are long-term possibilities, not launch requirements.
 
-The current decision is to prioritize a credible public website, responsible advertising readiness and audience growth, with the founder, AI assistance and one trusted adult for legal and administrative support.
+The current decision is to prioritize a credible public website, a first major content collection on plastic pollution and marine wildlife, pre-launch testing with friends and family, and sustainable audience growth. Advertising-provider research is deferred until an established audience exists. Funding options will be assessed gradually. The operating model remains the founder, AI assistance and one trusted adult for legal and administrative support.
