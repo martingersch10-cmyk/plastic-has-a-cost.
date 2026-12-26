@@ -1,16 +1,17 @@
 (() => {
+  const siteRoot = window.location.pathname.includes('/articles/') ? '../' : '';
   const navMarkup = `
-    <a aria-label="Plastic Has a Cost home" class="brand" href="index.html"><span aria-hidden="true" class="brand-mark">P<span>·</span></span><span>PLASTIC <b>HAS A COST</b></span></a>
+    <a aria-label="Plastic Has a Cost home" class="brand" href="${siteRoot}index.html"><span aria-hidden="true" class="brand-mark">P<span>·</span></span><span>PLASTIC <b>HAS A COST</b></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">Menu</button>
     <nav class="nav" id="primary-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="news.html">News</a>
-      <details><summary>The Issue ▾</summary><div class="nav-dropdown"><a href="problem.html">Plastic Pollution</a><a href="wildlife.html">Wildlife & Biodiversity</a><a href="climate.html">Climate Change</a></div></details>
-      <details><summary>Take Action ▾</summary><div class="nav-dropdown"><a href="index.html#global-cleanup-map">Global Cleanup Map</a><a href="organizations.html">Organizations</a><a href="campaigns.html">Campaigns</a><a href="solutions.html">Practical Actions</a></div></details>
-      <a href="solutions.html">Sustainable Living</a>
-      <a href="research.html">Data & Research</a>
+      <a href="${siteRoot}index.html">Home</a>
+      <a href="${siteRoot}news.html">News</a>
+      <details><summary>The Issue ▾</summary><div class="nav-dropdown"><a href="${siteRoot}problem.html">Plastic Pollution</a><a href="${siteRoot}wildlife.html">Wildlife & Biodiversity</a><a href="${siteRoot}climate.html">Climate Change</a></div></details>
+      <details><summary>Take Action ▾</summary><div class="nav-dropdown"><a href="index.html#global-cleanup-map">Global Cleanup Map</a><a href="${siteRoot}organizations.html">Organizations</a><a href="${siteRoot}campaigns.html">Campaigns</a><a href="${siteRoot}solutions.html">Practical Actions</a></div></details>
+      <a href="${siteRoot}solutions.html">Sustainable Living</a>
+      <a href="${siteRoot}research.html">Data & Research</a>
       <button class="nav-search-button" type="button" aria-expanded="false" aria-label="Search the website">Search</button>
-      <a class="nav-cta" href="standards.html#community-features" title="Visitor and organization accounts are deferred and are not currently available">Accounts · deferred</a>
+      <a class="nav-cta" href="${siteRoot}standards.html#community-features" title="Visitor and organization accounts are deferred and are not currently available">Accounts · deferred</a>
       <div class="nav-search" role="search"><label class="sr-only" for="site-search-input">Search Plastic Has a Cost</label><input id="site-search-input" type="search" placeholder="Search articles, topics and resources"><div class="search-results" aria-live="polite"></div></div>
     </nav>`;
   function initHeader() {
@@ -49,10 +50,15 @@
       }
     });
     const pages = [
-      ['Home','index.html'],['News','news.html'],['Plastic Pollution','problem.html'],
-      ['Wildlife & Biodiversity','wildlife.html'],['Climate Change','climate.html'],
-      ['Sustainable Living & Take Action','solutions.html'],['Organizations','organizations.html'],
-      ['Campaigns','campaigns.html'],['Data & Research','research.html'],['Standards & Privacy','standards.html']
+      ['Home',siteRoot+'index.html'],['News',siteRoot+'news.html'],['Plastic Pollution',siteRoot+'problem.html'],
+      ['Wildlife & Biodiversity',siteRoot+'wildlife.html'],['Climate Change',siteRoot+'climate.html'],
+      ['Sustainable Living & Take Action',siteRoot+'solutions.html'],['Organizations',siteRoot+'organizations.html'],
+      ['Campaigns',siteRoot+'campaigns.html'],['Data & Research',siteRoot+'research.html'],['Standards & Privacy',siteRoot+'standards.html'],
+      ['Plastic Pollution in Our Oceans',siteRoot+'articles/ocean-plastic.html'],
+      ['How Plastic Affects Marine Wildlife',siteRoot+'articles/marine-wildlife.html'],
+      ['The Hidden Problem of Microplastics',siteRoot+'articles/microplastics.html'],
+      ['Ghost Nets and Lost Fishing Gear',siteRoot+'articles/ghost-gear.html'],
+      ['Solutions to Ocean Plastic Pollution',siteRoot+'articles/ocean-plastic-solutions.html']
     ];
     let index = [];
     Promise.all(pages.map(async ([label,url]) => {
@@ -78,7 +84,7 @@
   }
   function addPlatformStylesheet() {
     if (document.querySelector('link[href="platform.css"]')) return;
-    const link=document.createElement('link'); link.rel='stylesheet'; link.href='platform.css'; document.head.append(link);
+    const link=document.createElement('link'); link.rel='stylesheet'; link.href=siteRoot+'platform.css'; document.head.append(link);
   }
   function dateOffset(date) {
     const today=new Date(); today.setHours(0,0,0,0);
@@ -96,7 +102,7 @@
     const type=document.getElementById('map-type');
     const country=document.getElementById('map-country');
     try {
-      const response=await fetch('solutions.html');
+      const response=await fetch(siteRoot+'solutions.html');
       if (!response.ok) throw new Error('Could not load event data');
       const html=await response.text();
       const match=html.match(/const cleanupEvents = (\[[\s\S]*?\]);/);
@@ -141,7 +147,7 @@
       [range,type,country].forEach(el=>el.addEventListener('change',render));
       render();
     } catch (error) {
-      mapEl.innerHTML='<p class="map-loading">The event map is temporarily unavailable. Please use the <a href="solutions.html">cleanup event listings</a>.</p>';
+      mapEl.innerHTML='<p class="map-loading">The event map is temporarily unavailable. Please use the <a href="${siteRoot}solutions.html">cleanup event listings</a>.</p>';
       list.innerHTML='<p>Event listings remain available on the Take Action page.</p>'; count.textContent='Unavailable';
     }
   }
