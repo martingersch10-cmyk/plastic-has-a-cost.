@@ -60,26 +60,77 @@
       ['Solutions to Ocean Plastic Pollution',siteRoot+'articles/ocean-plastic-solutions.html']
     ];
     let index = [];
+    let searchIndexReady = false;
+    function renderSearchResults() {
+      const q = searchInput.value.trim().toLowerCase();
+      searchResults.replaceChildren();
+      if (q.length < 2) return;
+      const results = [];
+      index.forEach(item => {
+        if (item.isArticle) {
+          const matchingBlocks = item.blocks.filter(block => block.text.includes(q));
+          matchingBlocks.forEach(block => results.push({label:item.label,url:item.url+'#search-hit-'+block.position,excerpt:block.text}));
+          if (!matchingBlocks.length && item.label.toLowerCase().includes(q)) results.push({label:item.label,url:item.url,excerpt:''});
+        } else if (item.label.toLowerCase().includes(q) || item.text.includes(q)) {
+          results.push({label:item.label,url:item.url,excerpt:item.text});
+        }
+      });
+      if (!results.length) {
+        const p=document.createElement('p');
+        p.textContent=searchIndexReady?'No matching pages or passages found.':'Searching…';
+        searchResults.append(p);
+        return;
+      }
+      results.slice(0,7).forEach(result => {
+        const a=document.createElement('a');
+        a.href=result.url;
+        const excerpt=result.excerpt ? result.excerpt.replace(/\\s+/g,' ').trim() : '';
+        const qIndex=excerpt.toLowerCase().indexOf(q);
+        const snippet=excerpt && qIndex>=0
+          ? (qIndex>65?'…':'')+excerpt.slice(Math.max(0,qIndex-65),Math.min(excerpt.length,qIndex+q.length+105))+(qIndex+q.length+105<excerpt.length?'…':'')
+          : excerpt.slice(0,150);
+        a.textContent=result.label+(snippet?' — '+snippet:'');
+        searchResults.append(a);
+      });
+    }
     Promise.all(pages.map(async ([label,url]) => {
       try {
         const response = await fetch(url);
         if (!response.ok) return null;
         const html = await response.text();
         const doc = new DOMParser().parseFromString(html,'text/html');
-        return {label,url,text:(doc.body?.innerText || doc.body?.textContent || '').toLowerCase()};
+        const isArticle = url.includes('/articles/');
+        const blocks = isArticle
+          ? [...doc.querySelectorAll('.article-body section p, .article-body section h2, .article-body section h3, .article-body section li')]
+              .map((node,position) => ({position,text:(node.innerText||node.textContent||'').replace(/\\s+/g,' ').trim().toLowerCase()}))
+              .filter(block => block.text)
+          : [];
+        return {label,url,text:(doc.body?.innerText || doc.body?.textContent || '').toLowerCase(),isArticle,blocks};
       } catch { return null; }
-    })).then(items => { index = items.filter(Boolean); });
-    searchInput.addEventListener('input', () => {
-      const q = searchInput.value.trim().toLowerCase();
-      searchResults.replaceChildren();
-      if (q.length < 2) return;
-      const matches = index.filter(item => item.label.toLowerCase().includes(q) || item.text.includes(q)).slice(0,7);
-      if (!matches.length) { const p=document.createElement('p'); p.textContent='No matching pages found.'; searchResults.append(p); return; }
-      matches.forEach(item => { const a=document.createElement('a'); a.href=item.url; a.textContent=item.label; searchResults.append(a); });
+    })).then(items => {
+      index = items.filter(Boolean);
+      searchIndexReady = true;
+      renderSearchResults();
     });
+    searchInput.addEventListener('input', renderSearchResults);
     header.querySelectorAll('details').forEach(details => details.addEventListener('toggle', () => {
       if (details.open) header.querySelectorAll('details').forEach(other => { if (other !== details) other.open = false; });
     }));
+  }
+  function initSearchTarget() {
+    const match = window.location.hash.match(/^#search-hit-(\\d+)$/);
+    if (!match) return;
+    const blocks = [...document.querySelectorAll('.article-body section p, .article-body section h2, .article-body section h3, .article-body section li')];
+    const target = blocks[Number(match[1])];
+    if (!target) return;
+    target.id = match[0].slice(1);
+    target.tabIndex = -1;
+    target.style.scrollMarginTop = '120px';
+    target.style.backgroundColor = '#fff4c2';
+    target.style.outline = '2px solid #d5ad42';
+    target.style.outlineOffset = '4px';
+    target.scrollIntoView({behavior:'auto',block:'center'});
+    target.focus({preventScroll:true});
   }
   function addPlatformStylesheet() {
     if (document.querySelector('link[href="platform.css"]')) return;
@@ -113,7 +164,7 @@
       mapEl.querySelectorAll('.map-loading').forEach(node=>node.remove());
       const map=window.L ? L.map(mapEl,{scrollWheelZoom:false}).setView([22,0],2) : null;
       if (map) L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);
-      const markerLayer=map ? (typeof L.markerClusterGroup==='function' ? L.markerClusterGroup({showCoverageOnHover:false,zoomToBoundsOnClick:false,spiderfyOnMaxZoom:true,maxClusterRadius:48,iconCreateFunction:cluster=>L.divIcon({html:`<span class=\"cleanup-cluster-count\">${cluster.getChildCount()>99?'99+':cluster.getChildCount()}</span>`,className:'cleanup-cluster-icon',iconSize:L.point(42,42)})}).addTo(map) : L.layerGroup().addTo(map)) : null;
+      const markerLayer=map ? (typeof L.markerClusterGroup==='function' ? L.markerClusterGroup({showCoverageOnHover:false,zoomToBoundsOnClick:false,spiderfyOnMaxZoom:false,maxClusterRadius:48,iconCreateFunction:cluster=>L.divIcon({html:`<span class=\"cleanup-cluster-count\">${cluster.getChildCount()>99?'99+':cluster.getChildCount()}</span>`,className:'cleanup-cluster-icon',iconSize:L.point(42,42)})}).addTo(map) : L.layerGroup().addTo(map)) : null;
       function focusSameLocationEvents(events,selector,scrollTarget){const coords=events.map(e=>[Number(e.lat),Number(e.lon)]);const same=coords.length>1&&coords.every(c=>c[0]===coords[0][0]&&c[1]===coords[0][1]);if(!same)return false;const cards=[...document.querySelectorAll(selector)];cards.forEach(card=>{card.style.outline='';card.style.outlineOffset='';card.removeAttribute('aria-current');});const matches=cards.filter(card=>events.some(e=>card.dataset.lat===String(e.lat)&&card.dataset.lon===String(e.lon)&&card.dataset.eventDate===String(e.date)));if(!matches.length)return true;matches.forEach(card=>{card.style.outline='3px solid #287b63';card.style.outlineOffset='2px';card.setAttribute('aria-current','true');});matches[0].scrollIntoView({behavior:'smooth',block:'nearest'});if(scrollTarget){const panel=document.querySelector(scrollTarget);if(panel)panel.scrollIntoView({behavior:'smooth',block:'nearest'});}return true;}
 function handleCleanupClusterClick(cluster,selector,scrollTarget){const childMarkers=cluster.getAllChildMarkers();const events=childMarkers.map(m=>m.options.cleanupEvent).filter(Boolean);if(focusSameLocationEvents(events,selector,scrollTarget))return;cluster.zoomToBounds();}
 if(markerLayer&&typeof markerLayer.on==='function'&&typeof L.markerClusterGroup==='function'){markerLayer.on('clusterclick',event=>handleCleanupClusterClick(event.layer,'.map-event','#map-event-list'));}
@@ -154,5 +205,5 @@ if(markerLayer&&typeof markerLayer.on==='function'&&typeof L.markerClusterGroup=
       list.innerHTML='<p>Event listings remain available on the Take Action page.</p>'; count.textContent='Unavailable';
     }
   }
-  document.addEventListener('DOMContentLoaded',()=>{addPlatformStylesheet();initHeader();initMap();});
+  document.addEventListener('DOMContentLoaded',()=>{addPlatformStylesheet();initHeader();initMap();initSearchTarget();});
 })();
