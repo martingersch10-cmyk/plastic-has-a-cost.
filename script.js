@@ -113,16 +113,10 @@
       mapEl.querySelectorAll('.map-loading').forEach(node=>node.remove());
       const map=window.L ? L.map(mapEl,{scrollWheelZoom:false}).setView([22,0],2) : null;
       if (map) L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);
-      const markerLayer=map ? (typeof L.markerClusterGroup==='function' ? L.markerClusterGroup({showCoverageOnHover:false,zoomToBoundsOnClick:false,spiderfyOnMaxZoom:false,maxClusterRadius:48,iconCreateFunction:cluster=>L.divIcon({html:`<span class=\"cleanup-cluster-count\">${cluster.getChildCount()>99?'99+':cluster.getChildCount()}</span>`,className:'cleanup-cluster-icon',iconSize:L.point(42,42)})}).addTo(map) : L.layerGroup().addTo(map)) : null;
-      function clusterEventList(cluster){
-        const events=cluster.getAllChildMarkers().map(marker=>marker.options.cleanupEvent).filter(Boolean).sort((a,b)=>a.date.localeCompare(b.date)||a.name.localeCompare(b.name));
-        const box=document.createElement('div');box.className='cleanup-cluster-popup';
-        const heading=document.createElement('strong');heading.textContent=events.length+' cleanup events at nearby locations';box.append(heading);
-        const list=document.createElement('ul');
-        events.forEach(event=>{const item=document.createElement('li');const title=document.createElement('strong');title.textContent=event.name;item.append(title);const details=document.createElement('p');details.textContent=formatDate(event.date)+' · '+event.time+' · '+event.city+', '+event.country;item.append(details);if(event.org){const org=document.createElement('p');org.textContent=event.org;item.append(org);}const link=document.createElement('a');link.href=event.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Organizer details / registration';item.append(link);list.append(item);});
-        box.append(list);return box;
-      }
-      if(markerLayer&&typeof markerLayer.on==='function'&&typeof L.markerClusterGroup==='function'){markerLayer.on('clusterclick',event=>{const cluster=event.layer;L.popup({maxWidth:340,maxHeight:320}).setLatLng(cluster.getLatLng()).setContent(clusterEventList(cluster)).openOn(map);});}
+      const markerLayer=map ? (typeof L.markerClusterGroup==='function' ? L.markerClusterGroup({showCoverageOnHover:false,zoomToBoundsOnClick:false,spiderfyOnMaxZoom:true,maxClusterRadius:48,iconCreateFunction:cluster=>L.divIcon({html:`<span class=\"cleanup-cluster-count\">${cluster.getChildCount()>99?'99+':cluster.getChildCount()}</span>`,className:'cleanup-cluster-icon',iconSize:L.point(42,42)})}).addTo(map) : L.layerGroup().addTo(map)) : null;
+      function focusSameLocationEvents(events,selector,scrollTarget){const coords=events.map(e=>[Number(e.lat),Number(e.lon)]);const same=coords.length>1&&coords.every(c=>c[0]===coords[0][0]&&c[1]===coords[0][1]);if(!same)return false;const cards=[...document.querySelectorAll(selector)];cards.forEach(card=>{card.style.outline='';card.style.outlineOffset='';card.removeAttribute('aria-current');});const matches=cards.filter(card=>events.some(e=>card.dataset.lat===String(e.lat)&&card.dataset.lon===String(e.lon)&&card.dataset.eventDate===String(e.date)));if(!matches.length)return true;matches.forEach(card=>{card.style.outline='3px solid #287b63';card.style.outlineOffset='2px';card.setAttribute('aria-current','true');});matches[0].scrollIntoView({behavior:'smooth',block:'nearest'});if(scrollTarget){const panel=document.querySelector(scrollTarget);if(panel)panel.scrollIntoView({behavior:'smooth',block:'nearest'});}return true;}
+function handleCleanupClusterClick(cluster,selector,scrollTarget){const childMarkers=cluster.getAllChildMarkers();const events=childMarkers.map(m=>m.options.cleanupEvent).filter(Boolean);if(focusSameLocationEvents(events,selector,scrollTarget))return;cluster.zoomToBounds();}
+if(markerLayer&&typeof markerLayer.on==='function'&&typeof L.markerClusterGroup==='function'){markerLayer.on('clusterclick',event=>handleCleanupClusterClick(event.layer,'.map-event','#map-event-list'));}
 
       function render() {
         list.replaceChildren(); if(markerLayer) markerLayer.clearLayers();
@@ -136,7 +130,7 @@
         const bounds=[];
         visible.forEach(event=>{
           const days=dateOffset(event.date),color=tier(days);
-          const article=document.createElement('article'); article.className='map-event';
+          const article=document.createElement('article'); article.className='map-event'; article.dataset.lat=String(event.lat); article.dataset.lon=String(event.lon); article.dataset.eventDate=String(event.date);
           const status=document.createElement('div'); status.className='event-date-tier'; status.style.color=color==='red'?'#b63838':color==='yellow'?'#9b7410':'#238451'; status.textContent=color==='red'?'WITHIN 7 DAYS':color==='yellow'?'WITHIN 30 DAYS':'WITHIN 4 MONTHS';
           const h=document.createElement('h3'); h.textContent=event.name;
           const date=document.createElement('p'); date.textContent=formatDate(event.date)+' · '+event.time;
