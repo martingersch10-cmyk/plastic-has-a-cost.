@@ -124,3 +124,16 @@
 .news-brief-title-link:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
 .news-brief .news-brief-title-link{display:inline;margin:0;font-size:inherit;font-weight:inherit}
 @media(prefers-reduced-motion:reduce){.news-brief-image{transition:none}.news-brief-image-link:hover .news-brief-image{transform:none}}
+
+/* Data & Research: linked editorial imagery */
+.data-record-image-link{display:block;margin:-1px -1px 16px;overflow:hidden;border-radius:9px 9px 0 0}
+.data-record-image{display:block;width:calc(100% + 2px);height:clamp(130px,18vw,190px);object-fit:cover;transition:transform .2s ease}
+.data-record-image-link:hover .data-record-image,.research-visual-image-link:hover img{transform:scale(1.025)}
+.data-record-image-link:focus-visible,.research-visual-image-link:focus-visible,.research-visual-title-link:focus-visible{outline:3px solid var(--phc-teal);outline-offset:3px}
+.data-record-image-credit{font-size:.7rem!important;line-height:1.4;margin:-9px 0 14px!important;color:var(--phc-muted)!important}
+.data-record-image-credit a{font-weight:800}
+.research-visual-image-link{display:block;overflow:hidden;border-radius:8px}
+.research-visual-image-link img{display:block;width:100%;transition:transform .2s ease}
+.research-visual-title-link{color:inherit;text-decoration:none}
+.research-visual-title-link:hover{text-decoration:underline;text-underline-offset:3px}
+@media(prefers-reduced-motion:reduce){.data-record-image,.research-visual-image-link img{transition:none}.data-record-image-link:hover .data-record-image,.research-visual-image-link:hover img{transform:none}}
