@@ -9,7 +9,7 @@ Scope: source-level review of public HTML, shared JavaScript/CSS, map configurat
 - Nine distinct embedded image files were copied into `assets/images/`, optimized, and the public HTML references were changed to local project paths. The pages no longer need to request those image files directly from `images.unsplash.com`, `upload.wikimedia.org` or `thumb.wikimedia.org`.
 - Leaflet and Leaflet.markercluster are already self-hosted under `assets/vendor/`; no Leaflet or MarkerCluster CDN request is needed.
 - The interactive cleanup maps still request raster map tiles from `https://tile.openstreetmap.org/{z}/{x}/{y}.png`. These are external requests initiated by each visitor's browser when map tiles are needed.
-- The site is hosted on GitHub Pages. Hosting infrastructure necessarily receives connection information such as IP address and request metadata. GitHub's hosting and privacy documentation should be reviewed separately before final publication.
+- The site is hosted on GitHub Pages. GitHub explicitly states that when a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes, whether or not the visitor is signed in. GitHub's General Privacy Statement also describes collection of service-usage and website-usage information. This is a provider-side collection; it is not an analytics script operated by this project. See https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages and https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
 - Source inspection found no analytics, advertising, tag-manager, visitor-account or form-submission scripts in the inspected pages. No cookie-writing or browser-storage code was identified in the previous source audit. This does not prove that the hosting provider or browser itself never uses cookies or logs.
 
 ## Current embedded third-party services
@@ -54,7 +54,7 @@ Links to research papers, organizer pages, source-image records and license page
 
 - The project does not currently operate visitor accounts, newsletter sign-ups, comment forms, advertising tags or analytics scripts in the inspected source.
 - The project does not intentionally send a visitor's map search text to an analytics service; search is client-side.
-- The project does not claim that no personal data is processed. GitHub Pages and OpenStreetMap receive ordinary connection/request information as described above.
+- The project does not claim that no personal data is processed. GitHub Pages logs and stores visitor IP addresses for security purposes; OpenStreetMap receives ordinary tile-request information as described above.
 - This audit does not establish GitHub's exact log-retention periods, the legal roles of each provider, international transfer details for every request, or compliance with GDPR, CCPA/CPRA, COPPA or other privacy laws.
 - A final public privacy notice still needs responsible adult review and confirmation against the live deployed site and the providers' current terms.
 
