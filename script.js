@@ -114,7 +114,7 @@
       mapEl.querySelectorAll('.map-loading').forEach(node=>node.remove());
       const map=window.L ? L.map(mapEl,{scrollWheelZoom:false}).setView([22,0],2) : null;
       if (map) L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);
-      const markerLayer=map ? L.layerGroup().addTo(map) : null;
+      const markerLayer=map ? (typeof L.markerClusterGroup==='function' ? L.markerClusterGroup({showCoverageOnHover:false,zoomToBoundsOnClick:true,spiderfyOnMaxZoom:true,maxClusterRadius:48,iconCreateFunction:cluster=>L.divIcon({html:`<span class=\"cleanup-cluster-count\">${cluster.getChildCount()>99?'99+':cluster.getChildCount()}</span>`,className:'cleanup-cluster-icon',iconSize:L.point(42,42)})}).addTo(map) : L.layerGroup().addTo(map)) : null;
       function render() {
         list.replaceChildren(); if(markerLayer) markerLayer.clearLayers();
         const max=Number(range.value);
@@ -136,7 +136,7 @@
           const a=document.createElement('a'); a.href=event.url; a.target='_blank'; a.rel='noopener noreferrer'; a.textContent='Organizer details / registration';
           article.append(status,h,date,place,org); if(event.note){const note=document.createElement('p');note.textContent=event.note;article.append(note);} article.append(a); list.append(article);
           if(map) {
-            const pinTier=color==='red'?'red':color==='yellow'?'yellow':'green'; const pinIcon=L.divIcon({className:'cleanup-pin-wrap',html:`<span class="cleanup-pin ${pinTier}\" style=\"display:block;width:24px;height:33px;border:0;border-radius:0;box-shadow:none;background:transparent\""><svg viewBox="0 0 32 44" aria-hidden="true" focusable="false"><path class="cleanup-pin-shape" d="M16 1C7.72 1 1 7.72 1 16c0 11.1 15 27 15 27s15-15.9 15-27C31 7.72 24.28 1 16 1Z"/></svg></span>`,iconSize:[24,33],iconAnchor:[12,32],popupAnchor:[0,-29]}); const marker=L.marker([event.lat,event.lon],{icon:pinIcon}).addTo(markerLayer);
+            const pinTier=color==='red'?'red':color==='yellow'?'yellow':'green'; const pinIcon=L.divIcon({className:'cleanup-pin-wrap',html:`<span class="cleanup-pin ${pinTier}\" style=\"display:block;width:24px;height:33px;border:0;border-radius:0;box-shadow:none;background:transparent\""><svg viewBox="0 0 32 44" aria-hidden="true" focusable="false"><path class="cleanup-pin-shape" d="M16 1C7.72 1 1 7.72 1 16c0 11.1 15 27 15 27s15-15.9 15-27C31 7.72 24.28 1 16 1Z"/></svg></span>`,iconSize:[24,33],iconAnchor:[12,32],popupAnchor:[0,-29]}); const marker=L.marker([event.lat,event.lon],{icon:pinIcon,draggable:false}).addTo(markerLayer);
             const popup=document.createElement('div'); const strong=document.createElement('strong');strong.textContent=event.name;const p=document.createElement('p');p.textContent=formatDate(event.date)+' · '+event.time;const loc=document.createElement('p');loc.textContent=event.city+', '+event.country;const link=document.createElement('a');link.href=event.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Organizer details / registration';popup.append(strong,p,loc,link);marker.bindPopup(popup);bounds.push([event.lat,event.lon]);
           }
         });

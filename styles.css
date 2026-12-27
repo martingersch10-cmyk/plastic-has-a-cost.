@@ -79,3 +79,9 @@
 #cleanup-map-view .cleanup-pin-wrap .cleanup-pin.yellow,
 #cleanup-map-view .cleanup-pin-wrap .cleanup-pin.green{display:block!important;width:24px!important;height:33px!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
 #cleanup-map-view .cleanup-pin-wrap .cleanup-pin svg{display:block!important;width:100%!important;height:100%!important;overflow:visible}
+
+
+/* Numbered cleanup-event clusters (Leaflet.markercluster). */
+.cleanup-cluster-icon{background:transparent!important;border:0!important}
+.cleanup-cluster-count{display:flex;align-items:center;justify-content:center;width:42px;height:42px;box-sizing:border-box;border:3px solid #fff;border-radius:50%;background:#087e78;color:#fff;font:800 14px/1 'Manrope',sans-serif;box-shadow:0 2px 8px rgba(16,47,55,.35);font-variant-numeric:tabular-nums}
+.cleanup-cluster-icon:focus-visible .cleanup-cluster-count{outline:3px solid #102f37;outline-offset:3px}
