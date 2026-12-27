@@ -101,3 +101,21 @@ These checks do not test visual rendering, keyboard or screen-reader usability, 
 - Updated the homepage network introduction to describe the directory and research pages that are available now.
 - Preserved the Standards & Privacy disclosures that explain which services are not currently offered; these are transparency statements, not advertised controls.
 - Static recheck covers 15 public HTML pages (10 top-level pages and five article pages), including document metadata, one H1 per page, duplicate IDs, local links and local fragments. Results are recorded by the current automated check; no visual browser or screen-reader test is claimed.
+
+
+## Follow-up image-attribution audit — 26 December 2026
+
+- Reviewed the five editorial Wikimedia Commons images used in the News cards, Data & Research cards and five article pages. The five Commons file pages were reachable and their displayed creators/licensing statuses were checked.
+- Confirmed three images are labelled CC BY 2.0 on Commons and two are U.S. federal public-domain works. The Laysan beach-debris and NOAA net images also have Commons entries showing U.S. federal public-domain status; the site retains CC BY 2.0 attribution where that license is listed.
+- Added direct CC BY 2.0 license links to News and Data & Research cards; linked public-domain labels to the relevant USGS or NPS guidance.
+- Created `IMAGE_CREDITS.md` as the central source register. Four Unsplash image IDs on the Problem and Wildlife pages still need their original photo pages and photographer metadata recorded; no photographer names were guessed.
+- This was a source-code and source-page review. It did not verify deployed visual rendering, image loading on every device, or constitute a legal opinion.
+
+
+## Follow-up static QA — 26 December 2026
+
+- Rechecked all 15 public HTML pages (10 top-level pages and five article pages). The HTML parser found no missing language attributes, document titles, non-empty meta descriptions or single-H1 structure.
+- No duplicate IDs, missing local file targets, broken local fragment targets, missing image alt attributes or unsafe `target="_blank"` links were found in the current source.
+- Shared `script.js` and the inline JavaScript on `solutions.html` pass Node.js syntax validation. The mobile navigation and site-search buttons have click handlers; map filters are wired to change handlers. This is source-level wiring inspection, not a real-browser interaction test.
+- Added direct license links to the CC BY 2.0 News and Data & Research image credits, and direct agency copyright guidance links for the U.S. federal public-domain image credits. See `IMAGE_CREDITS.md` for the five Commons image records and four Unsplash photo IDs still awaiting original photographer-page identification.
+- This pass did not test every external destination, live image delivery, deployed rendering, mobile/desktop visual layout, keyboard navigation or screen-reader behavior. Those remain open.
