@@ -1,6 +1,6 @@
 # Image Credits and Licensing Register
 
-Last reviewed: 26 December 2026  
+Last reviewed: 27 December 2026  
 Scope: images currently used on the public pages inspected in this pass. The linked file pages are the source of record for creator and licensing details. This register is not a legal opinion.
 
 ## Editorial collection images (News, Data & Research and article pages)
@@ -23,6 +23,24 @@ The following image files are served from Unsplash and appear on the Problem and
 - `photo-1546026423-cc4642628d2b` — Wildlife page.
 
 The Unsplash License generally does not require attribution, but the original photo pages should be identified and recorded as a quality and provenance improvement. Do not invent photographer names. Unsplash's guidance explains how to identify an original photo using its Visual Search: [Unsplash Visual Search guidance](https://help.unsplash.com/en/articles/4680447-visual-search). See also [Unsplash attribution guidance](https://help.unsplash.com/en/articles/2511315-guideline-attribution).
+
+## Local hosting update — 27 December 2026
+
+All nine distinct image files used by the inspected public pages have now been copied into the project repository under `assets/images/` and optimized as JPEGs (maximum 1,600 px on the longest edge, quality 83). The public pages now reference these local files rather than requesting the image bytes directly from Wikimedia or Unsplash. Repeated placements reuse the same local file. The original source and license records below remain in force; local hosting does not remove attribution obligations.
+
+| Local file | Original source | Current uses |
+|---|---|---|
+| `assets/images/beach-debris.jpg` | Wikimedia Commons — Susan White / USFWS | News, Data & Research, Ocean Plastic article |
+| `assets/images/turtle-underwater.jpg` | Wikimedia Commons — dronepicr | News, Data & Research, Marine Wildlife article |
+| `assets/images/microplastics-microscope.jpg` | Wikimedia Commons — USGS | News, Data & Research, Microplastics article |
+| `assets/images/derelict-fishing-nets.jpg` | Wikimedia Commons — NOAA Marine Debris Program | News, Data & Research, Ghost Gear article |
+| `assets/images/beach-cleanup-volunteers.jpg` | Wikimedia Commons — Debbie Foote / NPS | News, Data & Research, Ocean Plastic Solutions article |
+| `assets/images/problem-shoreline.jpg` | Unsplash image ID `photo-1618477461853-cf6ed80faba5` | Problem page |
+| `assets/images/wildlife-turtle.jpg` | Unsplash image ID `photo-1559827260-dc66d52bef19` | Wildlife page |
+| `assets/images/ocean-waves.jpg` | Unsplash image ID `photo-1500375592092-40eb2168fd21` | Wildlife page |
+| `assets/images/coral-reef.jpg` | Unsplash image ID `photo-1546026423-cc4642628d2b` | Wildlife page |
+
+The Unsplash License permits downloading, copying, modifying and distributing images, including for commercial use, and does not require attribution. The four original Unsplash photo-page URLs and photographer identities remain unverified in this register; no names have been inferred. Keep the Unsplash license link and image IDs as provenance records until the original photo pages can be confirmed. See [Unsplash License](https://unsplash.com/license) and [Unsplash Terms](https://unsplash.com/terms).
 
 ## Attribution checks completed
 

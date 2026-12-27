@@ -119,3 +119,12 @@ These checks do not test visual rendering, keyboard or screen-reader usability, 
 - Shared `script.js` and the inline JavaScript on `solutions.html` pass Node.js syntax validation. The mobile navigation and site-search buttons have click handlers; map filters are wired to change handlers. This is source-level wiring inspection, not a real-browser interaction test.
 - Added direct license links to the CC BY 2.0 News and Data & Research image credits, and direct agency copyright guidance links for the U.S. federal public-domain image credits. See `IMAGE_CREDITS.md` for the five Commons image records and four Unsplash photo IDs still awaiting original photographer-page identification.
 - This pass did not test every external destination, live image delivery, deployed rendering, mobile/desktop visual layout, keyboard navigation or screen-reader behavior. Those remain open.
+
+
+### Follow-up third-party image and privacy audit — 27 December 2026
+
+- Copied nine unique embedded image assets into `assets/images/` and changed the public HTML references to local paths. The nine source files were optimized as JPEGs (maximum 1,600 px on the longest edge).
+- Wikimedia source and license credits remain in `IMAGE_CREDITS.md`; the four Unsplash image IDs remain recorded with photographer/source-page identification marked as outstanding rather than guessed.
+- Leaflet and MarkerCluster are locally hosted. The only embedded third-party service identified in the inspected public map source is the OpenStreetMap standard raster tile endpoint. Its tile requests expose ordinary request data such as IP address, User-Agent, Referer and requested tile coordinates to the tile service.
+- Created `THIRD_PARTY_SERVICES_PRIVACY_AUDIT.md` documenting the current services, privacy implications, provider policies and remaining actions. This is an internal readiness record, not a published privacy notice or legal opinion.
+- A live browser network audit is still required after deployment. GitHub Pages hosting/logging and OpenStreetMap tile requests remain external processing; no claim is made that the site collects or processes no personal data.
