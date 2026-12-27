@@ -141,3 +141,12 @@
 /* Two live homepage feature cards after removing the deferred Campaign Center. */
 .platform-card-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:760px){.platform-card-grid.two{grid-template-columns:1fr}}
+
+/* Clicked cleanup clusters show an event list; they do not fan out into pins. */
+.cleanup-cluster-popup{max-height:270px;overflow-y:auto;min-width:210px;color:#102f37;font-size:13px;line-height:1.45}
+.cleanup-cluster-popup>strong{display:block;margin:0 0 8px;font-size:14px}
+.cleanup-cluster-popup ul{list-style:none;margin:0;padding:0}
+.cleanup-cluster-popup li{padding:9px 0;border-top:1px solid #dce5e1}
+.cleanup-cluster-popup li>strong{display:block}
+.cleanup-cluster-popup p{margin:3px 0}
+.cleanup-cluster-popup a{display:inline-block;margin-top:3px;font-weight:700}
