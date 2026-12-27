@@ -137,3 +137,7 @@
 .research-visual-title-link{color:inherit;text-decoration:none}
 .research-visual-title-link:hover{text-decoration:underline;text-underline-offset:3px}
 @media(prefers-reduced-motion:reduce){.data-record-image,.research-visual-image-link img{transition:none}.data-record-image-link:hover .data-record-image,.research-visual-image-link:hover img{transform:none}}
+
+/* Two live homepage feature cards after removing the deferred Campaign Center. */
+.platform-card-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.platform-card-grid.two{grid-template-columns:1fr}}

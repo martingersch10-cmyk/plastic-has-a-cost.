@@ -7,11 +7,10 @@
       <a href="${siteRoot}index.html">Home</a>
       <a href="${siteRoot}news.html">News</a>
       <details><summary>The Issue ▾</summary><div class="nav-dropdown"><a href="${siteRoot}problem.html">Plastic Pollution</a><a href="${siteRoot}wildlife.html">Wildlife & Biodiversity</a><a href="${siteRoot}climate.html">Climate Change</a></div></details>
-      <details><summary>Take Action ▾</summary><div class="nav-dropdown"><a href="index.html#global-cleanup-map">Global Cleanup Map</a><a href="${siteRoot}organizations.html">Organizations</a><a href="${siteRoot}campaigns.html">Campaigns</a><a href="${siteRoot}solutions.html">Practical Actions</a></div></details>
+      <details><summary>Take Action ▾</summary><div class="nav-dropdown"><a href="index.html#global-cleanup-map">Global Cleanup Map</a><a href="${siteRoot}organizations.html">Organizations</a><a href="${siteRoot}solutions.html">Practical Actions</a></div></details>
       <a href="${siteRoot}solutions.html">Sustainable Living</a>
       <a href="${siteRoot}research.html">Data & Research</a>
       <button class="nav-search-button" type="button" aria-expanded="false" aria-label="Search the website">Search</button>
-      <a class="nav-cta" href="${siteRoot}standards.html#community-features" title="Visitor and organization accounts are deferred and are not currently available">Accounts · deferred</a>
       <div class="nav-search" role="search"><label class="sr-only" for="site-search-input">Search Plastic Has a Cost</label><input id="site-search-input" type="search" placeholder="Search articles, topics and resources"><div class="search-results" aria-live="polite"></div></div>
     </nav>`;
   function initHeader() {
@@ -53,7 +52,7 @@
       ['Home',siteRoot+'index.html'],['News',siteRoot+'news.html'],['Plastic Pollution',siteRoot+'problem.html'],
       ['Wildlife & Biodiversity',siteRoot+'wildlife.html'],['Climate Change',siteRoot+'climate.html'],
       ['Sustainable Living & Take Action',siteRoot+'solutions.html'],['Organizations',siteRoot+'organizations.html'],
-      ['Campaigns',siteRoot+'campaigns.html'],['Data & Research',siteRoot+'research.html'],['Standards & Privacy',siteRoot+'standards.html'],
+      ['Data & Research',siteRoot+'research.html'],['Standards & Privacy',siteRoot+'standards.html'],
       ['Plastic Pollution in Our Oceans',siteRoot+'articles/ocean-plastic.html'],
       ['How Plastic Affects Marine Wildlife',siteRoot+'articles/marine-wildlife.html'],
       ['The Hidden Problem of Microplastics',siteRoot+'articles/microplastics.html'],

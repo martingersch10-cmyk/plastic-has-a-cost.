@@ -91,3 +91,13 @@ The current `main` branch was rechecked across all 11 public HTML pages:
 - `styles.css` and `platform.css` have balanced braces (225/225 and 154/154 respectively); this is only a basic structural check, not full CSS validation.
 
 These checks do not test visual rendering, keyboard or screen-reader usability, external-link accuracy, or live map behavior. Those remain open for browser and human review.
+
+
+### Follow-up public-site cleanup — 27 December 2026
+
+- Removed the unlaunched Campaign Center page and its homepage, footer, navigation and site-search entries.
+- Removed the newsletter sign-up teaser (no subscription service exists) and the deferred Accounts navigation link.
+- Removed the later-phase contributor-submission invitation and the organization-directory development roadmap paragraph. The public organization directory and its non-endorsement notice remain.
+- Updated the homepage network introduction to describe the directory and research pages that are available now.
+- Preserved the Standards & Privacy disclosures that explain which services are not currently offered; these are transparency statements, not advertised controls.
+- Static recheck covers 15 public HTML pages (10 top-level pages and five article pages), including document metadata, one H1 per page, duplicate IDs, local links and local fragments. Results are recorded by the current automated check; no visual browser or screen-reader test is claimed.
