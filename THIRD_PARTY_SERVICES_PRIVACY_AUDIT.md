@@ -71,3 +71,14 @@ Links to research papers, organizer pages, source-image records and license page
 - [ ] Obtain adult review of the final public privacy notice before publishing it.
 
 Last source review: 27 December 2026.
+
+
+## Follow-up: live browser audit and performance remediation — 27 December 2026
+
+A read-only Chromium/Playwright audit was supplied as `Plastic_Has_a_Cost_Network_Evidence.zip`. It sampled nine root pages, repeat and throttled homepage loads, and map/search/article interactions. The report recorded 306 successful HTTP 200 responses, 42 canceled map tile requests, no uncanceled main-page HTTP errors, no uncaught JavaScript errors, and no broken loaded images in the sampled runs. One interaction reproduced a 404 from the Global Cleanup Map navigation link on the Microplastics article: the shared link resolved to `/articles/index.html#global-cleanup-map`.
+
+The audit also found that the homepage hero still requested the Unsplash image directly, despite the earlier local-hosting work on the nine editorial image files. The hero has now been assigned responsive, locally hosted WebP crops derived from the same recorded Unsplash image ID. The News and Data & Research cards now reference locally hosted WebP derivatives of their existing five JPG source images. Source records and licensing notes remain in `IMAGE_CREDITS.md`.
+
+The following source changes have been prepared in response to the audit: (1) correct the shared map link using the calculated site root; (2) load the 14-page search index only when a visitor enters a query of at least two characters; (3) set the map's event bounds before attaching the OpenStreetMap tile layer; (4) use responsive local WebP hero images and WebP card images. These changes are source-level changes and require a successful Pages deployment plus a repeat live browser audit before they can be considered verified in production.
+
+The audit's performance values are single-run lab observations from cloud Chromium with a trusted network proxy, not real-user measurements or a full accessibility/cross-browser audit. No conclusion about legal compliance is made.

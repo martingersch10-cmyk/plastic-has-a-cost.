@@ -54,3 +54,20 @@ The Unsplash License permits downloading, copying, modifying and distributing im
 - Identify and record the original Unsplash photo pages and photographer names for the four Unsplash image IDs above.
 - Confirm the exact image crop and alt text in the live desktop and mobile layouts.
 - Recheck each source page before any future image replacement or reuse.
+
+
+## Responsive WebP derivatives — 27 December 2026
+
+The following WebP files are optimized display derivatives of the already-recorded source images. They do not replace or change the original source, photographer, attribution or licensing records above.
+
+| WebP file | Source image ID / local source | Display use |
+|---|---|---|
+| `assets/images/hero-ocean-mobile.webp` | Unsplash `photo-1500375592092-40eb2168fd21` | Homepage hero, mobile crop (800 × 1000) |
+| `assets/images/hero-ocean-desktop.webp` | Unsplash `photo-1500375592092-40eb2168fd21` | Homepage hero, desktop crop (1600 × 1000) |
+| `assets/images/beach-debris.webp` | Existing local `beach-debris.jpg` | News and Data & Research cards |
+| `assets/images/turtle-underwater.webp` | Existing local `turtle-underwater.jpg` | News and Data & Research cards |
+| `assets/images/microplastics-microscope.webp` | Existing local `microplastics-microscope.jpg` | News and Data & Research cards |
+| `assets/images/derelict-fishing-nets.webp` | Existing local `derelict-fishing-nets.jpg` | News and Data & Research cards |
+| `assets/images/beach-cleanup-volunteers.webp` | Existing local `beach-cleanup-volunteers.jpg` | News and Data & Research cards |
+
+The homepage hero now uses the same recorded Unsplash image ID locally, with separate mobile and desktop crops. The original image-page URL and photographer identity remain unverified; no creator name has been inferred.

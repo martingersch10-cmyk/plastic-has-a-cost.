@@ -7,7 +7,7 @@
       <a href="${siteRoot}index.html">Home</a>
       <a href="${siteRoot}news.html">News</a>
       <details><summary>The Issue ▾</summary><div class="nav-dropdown"><a href="${siteRoot}problem.html">Plastic Pollution</a><a href="${siteRoot}wildlife.html">Wildlife & Biodiversity</a><a href="${siteRoot}climate.html">Climate Change</a></div></details>
-      <details><summary>Take Action ▾</summary><div class="nav-dropdown"><a href="index.html#global-cleanup-map">Global Cleanup Map</a><a href="${siteRoot}organizations.html">Organizations</a><a href="${siteRoot}solutions.html">Practical Actions</a></div></details>
+      <details><summary>Take Action ▾</summary><div class="nav-dropdown"><a href="${siteRoot}index.html#global-cleanup-map">Global Cleanup Map</a><a href="${siteRoot}organizations.html">Organizations</a><a href="${siteRoot}solutions.html">Practical Actions</a></div></details>
       <a href="${siteRoot}solutions.html">Sustainable Living</a>
       <a href="${siteRoot}research.html">Data & Research</a>
       <button class="nav-search-button" type="button" aria-expanded="false" aria-label="Search the website">Search</button>
@@ -93,26 +93,37 @@
         searchResults.append(a);
       });
     }
-    Promise.all(pages.map(async ([label,url]) => {
-      try {
-        const response = await fetch(url);
-        if (!response.ok) return null;
-        const html = await response.text();
-        const doc = new DOMParser().parseFromString(html,'text/html');
-        const isArticle = url.includes('/articles/');
-        const blocks = isArticle
-          ? [...doc.querySelectorAll('.article-body section p, .article-body section h2, .article-body section h3, .article-body section li')]
-              .map((node,position) => ({position,text:(node.innerText||node.textContent||'').replace(/\\s+/g,' ').trim().toLowerCase()}))
-              .filter(block => block.text)
-          : [];
-        return {label,url,text:(doc.body?.innerText || doc.body?.textContent || '').toLowerCase(),isArticle,blocks};
-      } catch { return null; }
-    })).then(items => {
-      index = items.filter(Boolean);
-      searchIndexReady = true;
+    let searchIndexPromise = null;
+    function loadSearchIndex() {
+      if (searchIndexPromise) return searchIndexPromise;
+      searchIndexPromise = Promise.all(pages.map(async ([label,url]) => {
+        try {
+          const response = await fetch(url);
+          if (!response.ok) return null;
+          const html = await response.text();
+          const doc = new DOMParser().parseFromString(html,'text/html');
+          const isArticle = url.includes('/articles/');
+          const blocks = isArticle
+            ? [...doc.querySelectorAll('.article-body section p, .article-body section h2, .article-body section h3, .article-body section li')]
+                .map((node,position) => ({position,text:(node.innerText||node.textContent||'').replace(/\\s+/g,' ').trim().toLowerCase()}))
+                .filter(block => block.text)
+            : [];
+          return {label,url,text:(doc.body?.innerText || doc.body?.textContent || '').toLowerCase(),isArticle,blocks};
+        } catch { return null; }
+      })).then(items => {
+        index = items.filter(Boolean);
+        searchIndexReady = true;
+        renderSearchResults();
+      }).catch(() => {
+        searchIndexReady = true;
+        renderSearchResults();
+      });
+      return searchIndexPromise;
+    }
+    searchInput.addEventListener('input', () => {
+      if (searchInput.value.trim().length >= 2) loadSearchIndex();
       renderSearchResults();
     });
-    searchInput.addEventListener('input', renderSearchResults);
     header.querySelectorAll('details').forEach(details => details.addEventListener('toggle', () => {
       if (details.open) header.querySelectorAll('details').forEach(other => { if (other !== details) other.open = false; });
     }));
@@ -162,8 +173,8 @@
       countries.forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;country.append(o);});
       // Remove the static loading message once event data has loaded and map setup is beginning.
       mapEl.querySelectorAll('.map-loading').forEach(node=>node.remove());
-      const map=window.L ? L.map(mapEl,{scrollWheelZoom:false}).setView([22,0],2) : null;
-      if (map) L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);
+      const map=window.L ? L.map(mapEl,{scrollWheelZoom:false}) : null;
+      const tileLayer=map ? L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}) : null;
       const markerLayer=map ? (typeof L.markerClusterGroup==='function' ? L.markerClusterGroup({showCoverageOnHover:false,zoomToBoundsOnClick:false,spiderfyOnMaxZoom:false,maxClusterRadius:48,iconCreateFunction:cluster=>L.divIcon({html:`<span class=\"cleanup-cluster-count\">${cluster.getChildCount()>99?'99+':cluster.getChildCount()}</span>`,className:'cleanup-cluster-icon',iconSize:L.point(42,42)})}).addTo(map) : L.layerGroup().addTo(map)) : null;
       function showSameLocationEventsPopup(cluster,events){const sorted=[...events].sort((a,b)=>String(a.date).localeCompare(String(b.date))||String(a.name).localeCompare(String(b.name)));const box=document.createElement('div');const heading=document.createElement('strong');heading.textContent='Events at this location';box.append(heading);const list=document.createElement('ol');list.style.paddingLeft='20px';list.style.margin='8px 0 0';for(const event of sorted){const item=document.createElement('li');item.style.marginBottom='10px';const name=document.createElement('strong');name.textContent=event.name;const date=document.createElement('p');date.textContent=`${formatDate(event.date)} · ${event.time||''}`;const place=document.createElement('p');place.textContent=[event.city,event.country].filter(Boolean).join(', ');item.append(name,date,place);if(event.org){const org=document.createElement('p');org.textContent=event.org;item.append(org);}const link=document.createElement('a');link.href=event.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Event details / registration';item.append(link);list.append(item);}box.append(list);L.popup({maxWidth:300,maxHeight:360}).setLatLng(cluster.getLatLng()).setContent(box).openOn(map);}function handleCleanupClusterClick(cluster,selector,scrollTarget){const events=cluster.getAllChildMarkers().map(m=>m.options.cleanupEvent).filter(Boolean);const coords=events.map(e=>[Number(e.lat),Number(e.lon)]);const same=coords.length>1&&coords.every(c=>c[0]===coords[0][0]&&c[1]===coords[0][1]);if(same){showSameLocationEventsPopup(cluster,events);return;}cluster.zoomToBounds();}
 if(markerLayer&&typeof markerLayer.on==='function'&&typeof L.markerClusterGroup==='function'){markerLayer.on('clusterclick',event=>handleCleanupClusterClick(event.layer,'.map-event','#map-event-list'));}
@@ -199,6 +210,8 @@ if(markerLayer&&typeof markerLayer.on==='function'&&typeof L.markerClusterGroup=
       }
       [range,type,country].forEach(el=>el.addEventListener('change',render));
       render();
+      // Set the final event bounds before requesting OpenStreetMap tiles.
+      if (map && tileLayer) tileLayer.addTo(map);
     } catch (error) {
       mapEl.innerHTML='<p class="map-loading">The event map is temporarily unavailable. Please use the <a href="${siteRoot}solutions.html">cleanup event listings</a>.</p>';
       list.innerHTML='<p>Event listings remain available on the Take Action page.</p>'; count.textContent='Unavailable';
