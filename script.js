@@ -155,14 +155,15 @@
   function tier(offset) { return offset <= 7 ? 'red' : offset <= 30 ? 'yellow' : 'green'; }
   function formatDate(date) { return new Date(date+'T12:00:00').toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric',year:'numeric'}); }
   async function initMap() {
-    const mapEl=document.getElementById('global-map');
+    const mapEl=document.getElementById('global-map') || document.getElementById('cleanup-map-view');
     if (!mapEl) return;
-    const list=document.getElementById('map-event-list');
+    const list=document.getElementById('map-event-list') || document.getElementById('cleanup-list');
     const count=document.getElementById('map-result-count');
-    const range=document.getElementById('map-range');
-    const type=document.getElementById('map-type');
-    const country=document.getElementById('map-country');
+    const range=document.getElementById('map-range') || document.getElementById('cleanup-range');
+    const type=document.getElementById('map-type') || document.getElementById('cleanup-type');
+    const country=document.getElementById('map-country') || document.getElementById('cleanup-country');
     try {
+      if (!list || !range || !type || !country) throw new Error('Cleanup map controls are missing from this page');
       const response=await fetch(siteRoot+'solutions.html');
       if (!response.ok) throw new Error('Could not load event data');
       const html=await response.text();
@@ -172,7 +173,7 @@
       const countries=[...new Set(events.map(e=>e.country))].sort();
       countries.forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;country.append(o);});
       // Remove the static loading message once event data has loaded and map setup is beginning.
-      mapEl.querySelectorAll('.map-loading').forEach(node=>node.remove());
+      mapEl.querySelectorAll('.map-loading, #map-fallback').forEach(node=>node.remove());
       const map=window.L ? L.map(mapEl,{scrollWheelZoom:false}) : null;
       const tileLayer=map ? L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}) : null;
       const markerLayer=map ? (typeof L.markerClusterGroup==='function' ? L.markerClusterGroup({showCoverageOnHover:false,zoomToBoundsOnClick:false,spiderfyOnMaxZoom:false,maxClusterRadius:48,iconCreateFunction:cluster=>L.divIcon({html:`<span class=\"cleanup-cluster-count\">${cluster.getChildCount()>99?'99+':cluster.getChildCount()}</span>`,className:'cleanup-cluster-icon',iconSize:L.point(42,42)})}).addTo(map) : L.layerGroup().addTo(map)) : null;
@@ -187,7 +188,7 @@ if(markerLayer&&typeof markerLayer.on==='function'&&typeof L.markerClusterGroup=
           const kindOK=type.value==='all'||(type.value==='beach'&&/beach/i.test(e.kind))||(type.value==='river'&&/(river|creek)/i.test(e.kind))||(type.value==='park'&&/park/i.test(e.kind))||(type.value==='city'&&/(city|town|neighborhood)/i.test(e.kind));
           return days>=0&&days<=max&&kindOK&&(country.value==='all'||e.country===country.value);
         }).sort((a,b)=>a.date.localeCompare(b.date)||a.city.localeCompare(b.city));
-        count.textContent=visible.length+' listed';
+        if (count) count.textContent=visible.length+' listed';
         const bounds=[];
         visible.forEach(event=>{
           const days=dateOffset(event.date),color=tier(days);
@@ -213,8 +214,9 @@ if(markerLayer&&typeof markerLayer.on==='function'&&typeof L.markerClusterGroup=
       // Set the final event bounds before requesting OpenStreetMap tiles.
       if (map && tileLayer) tileLayer.addTo(map);
     } catch (error) {
-      mapEl.innerHTML='<p class="map-loading">The event map is temporarily unavailable. Please use the <a href="${siteRoot}solutions.html">cleanup event listings</a>.</p>';
-      list.innerHTML='<p>Event listings remain available on the Take Action page.</p>'; count.textContent='Unavailable';
+      mapEl.innerHTML='<p class="map-loading">The event map is temporarily unavailable. Please use the <a href="'+siteRoot+'solutions.html">cleanup event listings</a>.</p>';
+      if (list) list.innerHTML='<p>Event listings are temporarily unavailable. Please reload the page or visit the Take Action page.</p>';
+      if (count) count.textContent='Unavailable';
     }
   }
   document.addEventListener('DOMContentLoaded',()=>{addPlatformStylesheet();initHeader();initMap();initSearchTarget();});
